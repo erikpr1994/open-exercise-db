@@ -1,0 +1,31 @@
+{
+  "id": "band-triceps-pushdown",
+  "name": "Band Triceps Pushdown",
+  "aliases": [
+    "band pushdown",
+    "resistance band tricep pushdown",
+    "banded tricep pushdown"
+  ],
+  "family": "triceps-pushdown",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "push",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Attach the middle of a resistance band to a high point, for example a door anchor or a pull-up bar.",
+    "Face the anchor and hold one end of the band in each hand. Pull your elbows down to your sides so your forearms are about level with the floor.",
+    "Keep your elbows fixed at your sides and push your hands down until your arms are straight.",
+    "Squeeze your triceps at the bottom for one second.",
+    "Let your hands come up slowly until your forearms are level again."
+  ],
+  "images": [],
+  "video": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "supine-pelvic-tilt",
+  "name": "Supine Pelvic Tilt",
+  "aliases": [
+    "lying pelvic tilt",
+    "pelvic tilt on back",
+    "posterior pelvic tilt"
+  ],
+  "family": "mobility",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "lower back"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Lie on your back with your knees bent, your feet flat on the floor hip-width apart and your arms at your sides.",
+    "Let your lower back rest in its natural curve, with a small gap between it and the floor.",
+    "Breathe out and tighten your stomach muscles to tilt your pelvis back, so your lower back flattens into the floor. Keep your hips on the floor.",
+    "Hold for one or two seconds and keep breathing.",
+    "Slowly let your pelvis go back to the start, then repeat. Move only in a range that has no pain."
+  ],
+  "images": [],
+  "video": null
+}

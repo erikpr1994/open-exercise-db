@@ -1,6 +1,9 @@
 {
   "id": "smith-machine-calf-raise",
   "name": "Smith Machine Calf Raise",
+  "aliases": [
+    "smith calf raise"
+  ],
   "family": "calf-raise",
   "variantGroup": null,
   "modality": "strength",

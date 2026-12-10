@@ -1,0 +1,36 @@
+{
+  "id": "seated-band-row",
+  "name": "Seated Band Row",
+  "aliases": [
+    "band row",
+    "resistance band row",
+    "seated resistance band row",
+    "banded row"
+  ],
+  "family": "row",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "pull",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "lats",
+    "biceps",
+    "shoulders"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Sit on the floor with your legs straight and your knees a little soft.",
+    "Loop the middle of a resistance band around the soles of your feet and hold one end in each hand, palms facing in.",
+    "Sit tall with your arms straight in front of you and your shoulders down, away from your ears.",
+    "Pull your elbows back close to your sides and squeeze your shoulder blades together. Do not lean back.",
+    "Pause for one second, then let your arms go forward slowly until they are straight again."
+  ],
+  "images": [],
+  "video": null
+}

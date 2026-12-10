@@ -1,0 +1,33 @@
+{
+  "id": "band-face-pull",
+  "name": "Band Face Pull",
+  "aliases": [
+    "banded face pull",
+    "resistance band face pull"
+  ],
+  "family": "face-pull",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "pull",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "middle back",
+    "traps"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Attach the middle of a resistance band at about face height, for example to a door anchor or a rack.",
+    "Hold one end in each hand with your palms facing down and step back until the band is tight with your arms straight.",
+    "Pull the band toward your face and move your hands apart, so your elbows go out and back, level with your shoulders.",
+    "At the end, rotate your hands back so they are beside your ears and squeeze your shoulder blades together.",
+    "Hold for one second, then let your arms go forward slowly."
+  ],
+  "images": [],
+  "video": null
+}

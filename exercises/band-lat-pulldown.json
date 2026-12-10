@@ -1,0 +1,34 @@
+{
+  "id": "band-lat-pulldown",
+  "name": "Band Lat Pulldown",
+  "aliases": [
+    "banded lat pulldown",
+    "resistance band lat pulldown",
+    "band pulldown"
+  ],
+  "family": "lat-pulldown",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "pull",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "lats"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "middle back"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Attach the middle of a resistance band to a high point, for example a door anchor or a pull-up bar.",
+    "Kneel or sit facing the anchor. Hold one end in each hand with your arms straight up and the band tight.",
+    "Pull your shoulders down, then pull your elbows down and back toward your sides.",
+    "Stop when your hands are near your shoulders and squeeze your back muscles.",
+    "Let your arms go up slowly until they are straight again."
+  ],
+  "images": [],
+  "video": null
+}

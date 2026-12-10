@@ -1358,5 +1358,13 @@
     "to": "unilateral",
     "date": "2026-11-24",
     "reason": "The instructions cross one ankle over the opposite knee and stretch one hip at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "oblique-crunches-on-the-floor",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-10",
+    "reason": "The instructions lie on one side and crunch one oblique at a time; the bilateral value contradicts them. The instructions now say to switch sides."
   }
 ]

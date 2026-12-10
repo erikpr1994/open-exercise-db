@@ -1,0 +1,31 @@
+{
+  "id": "big-toe-extension-stretch",
+  "name": "Big Toe Extension Stretch",
+  "aliases": [
+    "plantar fascia stretch",
+    "hallux extension stretch",
+    "toe extension stretch"
+  ],
+  "family": "calf-ankle-stretch",
+  "variantGroup": null,
+  "modality": "stretching",
+  "level": "beginner",
+  "mechanic": null,
+  "force": "static",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "measurementType": "time",
+  "laterality": "unilateral",
+  "instructions": [
+    "Sit on a chair and cross one leg so that the ankle rests on the opposite knee.",
+    "Hold the base of the toes with one hand and pull them up toward your shin.",
+    "Pull until you feel a stretch along the sole of the foot. With your other hand, you can feel the tight band under the arch.",
+    "Hold for the set time without pain and breathe slowly.",
+    "Release, then repeat with the other foot."
+  ],
+  "images": [],
+  "video": null
+}
