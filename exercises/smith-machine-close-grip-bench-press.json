@@ -1,6 +1,9 @@
 {
   "id": "smith-machine-close-grip-bench-press",
   "name": "Smith Machine Close-Grip Bench Press",
+  "aliases": [
+    "smith close grip bench"
+  ],
   "family": "bench-press",
   "variantGroup": "Machine/Smith",
   "modality": "strength",

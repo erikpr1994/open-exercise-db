@@ -1,0 +1,34 @@
+{
+  "id": "band-chest-press",
+  "name": "Band Chest Press",
+  "aliases": [
+    "resistance band chest press",
+    "standing band chest press",
+    "banded chest press"
+  ],
+  "family": "bench-press",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Attach the middle of a resistance band at chest height behind you, or put it around your upper back.",
+    "Hold one end in each hand at the sides of your chest, with your elbows bent and a little below your shoulders.",
+    "Step forward until the band is tight. Stand in a split stance and brace your stomach.",
+    "Push your hands forward until your arms are straight in front of your chest.",
+    "Let your hands come back slowly to the sides of your chest."
+  ],
+  "images": [],
+  "video": null
+}

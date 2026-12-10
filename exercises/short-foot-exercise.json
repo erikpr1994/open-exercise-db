@@ -1,0 +1,31 @@
+{
+  "id": "short-foot-exercise",
+  "name": "Short Foot Exercise",
+  "aliases": [
+    "short-foot hold",
+    "short foot",
+    "foot doming"
+  ],
+  "family": "balance",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "static",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Sit on a chair with one bare foot flat on the floor and the toes relaxed and long.",
+    "Without curling the toes, pull the ball of the foot toward the heel so the arch lifts and the foot gets shorter.",
+    "Keep the big toe and the heel on the floor the whole time.",
+    "Hold the arch up for about five seconds, then relax.",
+    "Repeat for the set reps, then change feet. When it is easy, do it standing, then standing on one leg."
+  ],
+  "images": [],
+  "video": null
+}

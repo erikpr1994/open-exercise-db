@@ -1,0 +1,33 @@
+{
+  "id": "band-biceps-curl",
+  "name": "Band Biceps Curl",
+  "aliases": [
+    "band curl",
+    "resistance band curl",
+    "banded bicep curl"
+  ],
+  "family": "curl",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "pull",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [
+    "forearms"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Stand on the middle of a resistance band with your feet hip-width apart.",
+    "Hold one end in each hand with your palms facing forward and your arms straight at your sides.",
+    "Keep your elbows close to your body and curl your hands up toward your shoulders.",
+    "Squeeze your biceps at the top for one second.",
+    "Lower your hands slowly until your arms are straight again. Do not swing your body."
+  ],
+  "images": [],
+  "video": null
+}
