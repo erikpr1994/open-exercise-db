@@ -1,0 +1,31 @@
+{
+  "id": "block-ankle-rock",
+  "name": "Block Ankle Rock",
+  "aliases": [
+    "cork block ankle rock",
+    "ankle rock on block",
+    "elevated foot ankle rock"
+  ],
+  "family": "mobility",
+  "variantGroup": null,
+  "modality": "stretching",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": null,
+  "equipment": "other",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "measurementType": "time",
+  "laterality": "unilateral",
+  "instructions": [
+    "Stand and put one foot flat on a cork or yoga block. Put the other foot behind you for balance.",
+    "Keep the heel and the whole sole of the front foot on the block.",
+    "Slowly rock the shin of the front leg forward over the toes until you feel a stretch in the ankle and calf, then rock back.",
+    "Do not bounce, and move only in a range that has no pain.",
+    "Continue for the set time, then switch sides."
+  ],
+  "images": [],
+  "video": null
+}

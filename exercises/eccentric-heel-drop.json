@@ -1,0 +1,31 @@
+{
+  "id": "eccentric-heel-drop",
+  "name": "Eccentric Heel Drop",
+  "aliases": [
+    "Alfredson heel drop",
+    "eccentric calf raise",
+    "heel drop off step"
+  ],
+  "family": "calf-raise",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Stand with the balls of both feet on the edge of a step and hold a rail for balance.",
+    "Rise up onto your toes with both feet.",
+    "Take the weight onto one leg and slowly lower that heel below the level of the step for about three seconds.",
+    "Put the other foot back on the step and use both feet to rise up again.",
+    "Repeat for the set reps, then switch sides. Some mild discomfort can be normal, but stop if the pain is sharp."
+  ],
+  "images": [],
+  "video": null
+}

@@ -1,6 +1,10 @@
 {
   "id": "cable-internal-rotation",
   "name": "Cable Internal Rotation",
+  "aliases": [
+    "cable shoulder internal rotation",
+    "seated cable internal rotation"
+  ],
   "family": "rotator-cuff",
   "variantGroup": null,
   "modality": "strength",
