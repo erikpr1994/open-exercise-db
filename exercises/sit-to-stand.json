@@ -1,0 +1,34 @@
+{
+  "id": "sit-to-stand",
+  "name": "Sit-to-Stand",
+  "aliases": [
+    "chair stand",
+    "chair sit-to-stand",
+    "sit to stand from chair"
+  ],
+  "family": "squat",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Sit near the front of a sturdy chair with your feet flat on the floor, hip-width apart, and slightly behind your knees.",
+    "Cross your arms over your chest, or reach them forward if you need help to balance.",
+    "Lean your chest forward and push through your whole foot to stand all the way up.",
+    "Slowly sit back down with control until you touch the seat, without dropping into it.",
+    "Repeat for the set reps. Use the armrests to help if you need to."
+  ],
+  "images": [],
+  "video": null
+}

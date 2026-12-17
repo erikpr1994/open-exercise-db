@@ -1,0 +1,32 @@
+{
+  "id": "heel-slide",
+  "name": "Heel Slide",
+  "aliases": [
+    "supine heel slide",
+    "lying heel slide"
+  ],
+  "family": "mobility",
+  "variantGroup": null,
+  "modality": "stretching",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "quadriceps"
+  ],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Lie on your back with both legs straight. A towel under the heel can help it slide.",
+    "Slowly slide the heel of one leg toward your buttocks, so that the knee bends.",
+    "Stop when you feel a stretch or a mild pull at the knee. Do not push into pain.",
+    "Hold for a few seconds.",
+    "Slide the heel back until the leg is straight, repeat for the set reps, then switch sides."
+  ],
+  "images": [],
+  "video": null
+}

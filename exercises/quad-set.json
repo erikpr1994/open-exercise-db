@@ -1,0 +1,31 @@
+{
+  "id": "quad-set",
+  "name": "Quad Set",
+  "aliases": [
+    "quadriceps setting",
+    "static quad contraction",
+    "isometric quad squeeze"
+  ],
+  "family": "leg-extension",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "static",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Sit or lie with one leg straight in front of you. A small rolled towel under the knee can help.",
+    "Tighten the muscle on the front of the thigh to push the back of the knee down into the floor or the towel.",
+    "Pull your toes up toward you as you tighten, so the kneecap moves up slightly.",
+    "Hold for five seconds and keep breathing.",
+    "Relax fully, repeat for the set reps, then switch sides."
+  ],
+  "images": [],
+  "video": null
+}

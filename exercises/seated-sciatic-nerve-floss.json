@@ -1,0 +1,33 @@
+{
+  "id": "seated-sciatic-nerve-floss",
+  "name": "Seated Sciatic Nerve Floss",
+  "aliases": [
+    "sciatic nerve glide",
+    "sciatic nerve flossing",
+    "seated nerve slider"
+  ],
+  "family": "mobility",
+  "variantGroup": null,
+  "modality": "stretching",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "calves"
+  ],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Sit tall on the edge of a chair with both feet on the floor.",
+    "Look down and let your upper back round slightly while the knee of one leg stays bent.",
+    "Straighten that knee and pull the toes up toward you, and at the same time lift your head to look up.",
+    "Then bend the knee and look down again. Keep the movement smooth and stay out of pain, tingling or numbness.",
+    "Repeat for the set reps, then switch sides."
+  ],
+  "images": [],
+  "video": null
+}

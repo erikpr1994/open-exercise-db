@@ -1,6 +1,10 @@
 {
   "id": "external-rotation",
   "name": "External Rotation",
+  "aliases": [
+    "side-lying dumbbell external rotation",
+    "side-lying external rotation"
+  ],
   "family": "rotator-cuff",
   "variantGroup": null,
   "modality": "strength",

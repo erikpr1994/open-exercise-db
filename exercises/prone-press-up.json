@@ -1,0 +1,33 @@
+{
+  "id": "prone-press-up",
+  "name": "Prone Press-Up",
+  "aliases": [
+    "McKenzie press-up",
+    "extension in lying",
+    "McKenzie extension"
+  ],
+  "family": "mobility",
+  "variantGroup": null,
+  "modality": "stretching",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abdominals"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Lie face down with your hands flat on the floor under your shoulders.",
+    "Keep your hips, legs and lower back relaxed on the floor.",
+    "Straighten your arms to slowly push your upper body up, while your hips stay on the floor.",
+    "Hold the top for one to two seconds and breathe out to let the lower back sag.",
+    "Lower slowly to the floor and repeat. Stop if the pain spreads further down a leg."
+  ],
+  "images": [],
+  "video": null
+}

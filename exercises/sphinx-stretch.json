@@ -1,0 +1,33 @@
+{
+  "id": "sphinx-stretch",
+  "name": "Sphinx Stretch",
+  "aliases": [
+    "sphinx pose",
+    "prone on elbows",
+    "Salamba Bhujangasana"
+  ],
+  "family": "back-lat-stretch",
+  "variantGroup": null,
+  "modality": "stretching",
+  "level": "beginner",
+  "mechanic": null,
+  "force": "static",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abdominals"
+  ],
+  "measurementType": "time",
+  "laterality": "bilateral",
+  "instructions": [
+    "Lie face down with your legs straight and the tops of your feet on the floor.",
+    "Put your elbows under your shoulders and your forearms flat on the floor, parallel to each other.",
+    "Press your forearms down to lift your chest, while your hips stay on the floor.",
+    "Relax your lower back and buttocks, and keep your shoulders away from your ears.",
+    "Hold for the set time and breathe slowly, then lower down."
+  ],
+  "images": [],
+  "video": null
+}

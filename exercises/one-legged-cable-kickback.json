@@ -1,6 +1,10 @@
 {
   "id": "one-legged-cable-kickback",
   "name": "One-Legged Cable Kickback",
+  "aliases": [
+    "cable glute kickback",
+    "single-leg cable kickback"
+  ],
   "family": "glute-kickback",
   "variantGroup": null,
   "modality": "strength",
