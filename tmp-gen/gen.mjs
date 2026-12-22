@@ -27,6 +27,8 @@ for (const [id, actions] of Object.entries(frames)) {
         images: refs.map((image_url) => ({ image_url })),
         size: '1536x1024',
         n: 1,
+        watermark: false,
+        providerOptions: { bytedance: { watermark: false } },
       }),
     });
     if (!response.ok) { console.error(id, n, response.status, await response.text()); continue; }
