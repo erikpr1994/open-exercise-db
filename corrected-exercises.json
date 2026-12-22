@@ -1374,5 +1374,21 @@
     "to": "reps",
     "date": "2026-12-22",
     "reason": "The instructions repeat a jump 5-10 times on each leg; the time value contradicts them. Split Jump and Scissors Jump count reps for the same movement."
+  },
+  {
+    "id": "frog-hops",
+    "field": "measurementType",
+    "from": "time",
+    "to": "reps",
+    "date": "2026-12-22",
+    "reason": "The instructions repeat the jump 5-10 times; the time value contradicts them."
+  },
+  {
+    "id": "standing-olympic-plate-hand-squeeze",
+    "field": "measurementType",
+    "from": "weighted_time",
+    "to": "weight_reps",
+    "date": "2026-12-22",
+    "reason": "The instructions lower and raise the plates for a number of repetitions; the weighted time value contradicts them."
   }
 ]
