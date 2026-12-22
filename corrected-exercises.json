@@ -1366,5 +1366,13 @@
     "to": "unilateral",
     "date": "2026-12-10",
     "reason": "The instructions lie on one side and crunch one oblique at a time; the bilateral value contradicts them. The instructions now say to switch sides."
+  },
+  {
+    "id": "split-squats",
+    "field": "measurementType",
+    "from": "time",
+    "to": "reps",
+    "date": "2026-12-22",
+    "reason": "The instructions repeat a jump 5-10 times on each leg; the time value contradicts them. Split Jump and Scissors Jump count reps for the same movement."
   }
 ]
