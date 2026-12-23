@@ -1,0 +1,32 @@
+{
+  "id": "isometric-hamstring-heel-press",
+  "name": "Isometric Hamstring Heel Press",
+  "aliases": [
+    "hamstring isometric heel press",
+    "hamstring set",
+    "supine heel dig"
+  ],
+  "family": "leg-curl",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "static",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "glutes"
+  ],
+  "measurementType": "time",
+  "laterality": "unilateral",
+  "instructions": [
+    "Lie on your back with one leg straight. Bend the other knee about 30 degrees and rest the heel on the floor.",
+    "Press the heel into the floor, as if you pull it toward your hips. The heel does not move and your hips stay on the floor.",
+    "Hold a steady push for the set time and keep breathing.",
+    "Relax fully, then switch sides."
+  ],
+  "images": [],
+  "video": null
+}
