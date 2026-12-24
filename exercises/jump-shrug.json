@@ -22,6 +22,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand with the bar held at mid-thigh, with an overhand grip just outside your legs and your chest up.",
     "Bend your knees slightly and push your hips back, with the bar close to your thighs.",
