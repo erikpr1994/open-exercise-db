@@ -1,6 +1,9 @@
 {
   "id": "alternate-incline-dumbbell-curl",
   "name": "Alternate Incline Dumbbell Curl",
+  "aliases": [
+    "alternating incline dumbbell curl"
+  ],
   "family": "curl",
   "variantGroup": "Dumbbell",
   "modality": "strength",

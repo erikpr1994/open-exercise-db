@@ -1,0 +1,35 @@
+{
+  "id": "b-stance-hip-thrust",
+  "name": "B-Stance Hip Thrust",
+  "aliases": [
+    "kickstand hip thrust",
+    "staggered-stance hip thrust"
+  ],
+  "family": "hip-thrust",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "abductors",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Sit on the floor with your upper back against the long side of a bench. Roll a padded barbell over your legs until it is across your hips.",
+    "Put the working foot flat on the floor so that its shin is vertical at the top. Move the other foot forward until its heel is level with the toes of the working foot.",
+    "Keep most of the load on the working leg. The other foot is only there for balance.",
+    "Tuck your chin, brace your trunk and push through the working heel to lift your hips until your trunk and thigh are in line.",
+    "Squeeze the glute at the top, keep your hips level, then lower under control.",
+    "Do all the repetitions on one side, then change sides."
+  ],
+  "images": [],
+  "video": null
+}

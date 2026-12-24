@@ -1,6 +1,9 @@
 {
   "id": "iron-cross",
   "name": "Iron Cross",
+  "aliases": [
+    "dumbbell iron cross"
+  ],
   "family": "lateral-raise",
   "variantGroup": null,
   "modality": "strength",
@@ -21,7 +24,13 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
-  "instructions": [],
+  "instructions": [
+    "Stand with your feet shoulder-width apart and a light dumbbell in each hand. Raise your arms straight out to the sides at shoulder height.",
+    "Push your hips back and bend your knees to squat. At the same time, bring your straight arms forward until they are in front of you at shoulder height.",
+    "Squat until your thighs are close to parallel to the floor. Keep your chest up and your heels down.",
+    "Stand up and open your arms back out to the sides, still at shoulder height.",
+    "Keep your arms at shoulder height for the whole set. Stop when they start to drop."
+  ],
   "images": [
     "iron-cross/0.jpg",
     "iron-cross/1.jpg"

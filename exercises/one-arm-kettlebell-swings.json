@@ -22,7 +22,14 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
-  "instructions": [],
+  "instructions": [
+    "Stand with your feet a little wider than your shoulders and a kettlebell on the floor about 30 cm in front of you.",
+    "Push your hips back with a flat back, hold the handle with one hand and swing the kettlebell back between your legs. Keep the other arm free at your side.",
+    "Drive your hips forward and stand tall, so the kettlebell swings up to about chest height. The arm stays relaxed and does not lift the weight.",
+    "Keep your shoulders level and do not let the weight turn your trunk.",
+    "Let the kettlebell fall, push your hips back as it passes between your legs, and start the next repetition.",
+    "Do all the repetitions on one side, then change hands."
+  ],
   "images": [
     "one-arm-kettlebell-swings/0.jpg",
     "one-arm-kettlebell-swings/1.jpg"

@@ -1,6 +1,10 @@
 {
   "id": "body-tricep-press",
   "name": "Body Tricep Press",
+  "aliases": [
+    "bodyweight skull crusher",
+    "bodyweight triceps extension"
+  ],
   "family": "triceps-extension",
   "variantGroup": "Bodyweight",
   "modality": "strength",

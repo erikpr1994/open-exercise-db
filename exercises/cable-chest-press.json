@@ -1,6 +1,9 @@
 {
   "id": "cable-chest-press",
   "name": "Cable Chest Press",
+  "aliases": [
+    "seated cable chest press"
+  ],
   "family": "bench-press",
   "variantGroup": "Cable",
   "modality": "strength",

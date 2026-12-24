@@ -1,0 +1,39 @@
+{
+  "id": "sled-pull",
+  "name": "Sled Pull",
+  "aliases": [
+    "rope sled pull",
+    "hand-over-hand sled pull"
+  ],
+  "family": "sled-push-drag",
+  "variantGroup": null,
+  "modality": "strongman",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "pull",
+  "equipment": "sled",
+  "primaryMuscles": [
+    "lats",
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "quadriceps",
+    "shoulders"
+  ],
+  "measurementType": "weighted_time",
+  "laterality": "bilateral",
+  "instructions": [
+    "Tie a long rope to a loaded sled. Walk to the other end of the rope and face the sled.",
+    "Hold the rope with both hands. Bend your knees, push your hips back and lean back a little until the rope is tight.",
+    "Pull the rope toward your hips with one hand while the other hand reaches forward for the next grip.",
+    "Keep pulling hand over hand and keep the rope tight, so the sled does not stop. If you have room, push through your legs and take short steps back.",
+    "Continue until the sled reaches you or the set time ends."
+  ],
+  "images": [],
+  "video": null
+}

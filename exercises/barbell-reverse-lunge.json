@@ -1,0 +1,35 @@
+{
+  "id": "barbell-reverse-lunge",
+  "name": "Barbell Reverse Lunge",
+  "aliases": [
+    "barbell rear lunge",
+    "barbell backward lunge"
+  ],
+  "family": "lunge",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps",
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "adductors",
+    "calves",
+    "hamstrings"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Set the bar in a rack just below shoulder height. Put it across your upper back, lift it off the rack and step clear. Stand with your feet hip-width apart.",
+    "Brace your trunk and step back with one leg, landing on the ball of that foot.",
+    "Bend both knees until the back knee is just above the floor. Keep most of your weight on the whole front foot.",
+    "Push through the front foot to stand up and bring the back foot forward again.",
+    "Do all the repetitions on one side, then change sides, or change legs on each repetition."
+  ],
+  "images": [],
+  "video": null
+}
