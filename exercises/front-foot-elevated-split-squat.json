@@ -1,0 +1,36 @@
+{
+  "id": "front-foot-elevated-split-squat",
+  "name": "Front-Foot-Elevated Split Squat",
+  "aliases": [
+    "FFESS",
+    "deficit split squat"
+  ],
+  "family": "squat",
+  "variantGroup": "Split & Single-Leg",
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Put a low step or a weight plate on the floor, 5 to 15 cm high. Hold a dumbbell in each hand at your sides.",
+    "Place your whole front foot on the step. Put the other foot behind you on the floor, on the ball of the foot.",
+    "Lower straight down by bending both knees. Let the front knee move forward over the toes and keep the front heel down.",
+    "Go down until the back knee is just above the floor, or as deep as you can control.",
+    "Push through the whole front foot to stand up, without moving your feet.",
+    "Do all the repetitions on one side, then change sides."
+  ],
+  "images": [],
+  "video": null
+}

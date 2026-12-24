@@ -1,6 +1,9 @@
 {
   "id": "barbell-lunge",
   "name": "Barbell Lunge",
+  "aliases": [
+    "barbell forward lunge"
+  ],
   "family": "lunge",
   "variantGroup": null,
   "modality": "strength",

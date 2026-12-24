@@ -1,0 +1,39 @@
+{
+  "id": "burpee-broad-jump",
+  "name": "Burpee Broad Jump",
+  "aliases": [
+    "broad jump burpee",
+    "burpee long jump"
+  ],
+  "family": "burpee",
+  "variantGroup": null,
+  "modality": "plyometrics",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps",
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "hip flexors",
+    "shoulders",
+    "triceps"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "instructions": [
+    "Stand with your feet about hip-width apart and clear space in front of you.",
+    "Put your hands on the floor, jump or step your feet back, and lower your chest to the floor.",
+    "Push up and bring your feet forward to just behind your hands.",
+    "Swing your arms and jump forward as far as you can control, taking off from both feet.",
+    "Land softly on both feet with your knees bent, then start the next repetition from that spot."
+  ],
+  "images": [],
+  "video": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "sandbag-lunge",
+  "name": "Sandbag Lunge",
+  "aliases": [
+    "sandbag walking lunge",
+    "walking sandbag lunge"
+  ],
+  "family": "lunge",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "sandbag",
+  "primaryMuscles": [
+    "quadriceps",
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "adductors",
+    "calves",
+    "hamstrings",
+    "lower back"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Lift the sandbag onto your upper back, across both shoulders, and hold it with both hands. Stand tall with your feet hip-width apart.",
+    "Take a long step forward with one leg.",
+    "Bend both knees until the back knee touches the floor lightly. Keep your chest up and your front heel down.",
+    "Push through the front foot and stand up fully.",
+    "Step forward with the other leg and repeat, changing legs on each step."
+  ],
+  "images": [],
+  "video": null
+}

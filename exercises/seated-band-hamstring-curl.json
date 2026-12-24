@@ -1,6 +1,10 @@
 {
   "id": "seated-band-hamstring-curl",
   "name": "Seated Band Hamstring Curl",
+  "aliases": [
+    "banded hamstring curl",
+    "resistance band leg curl"
+  ],
   "family": "leg-curl",
   "variantGroup": null,
   "modality": "strength",

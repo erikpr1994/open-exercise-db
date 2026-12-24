@@ -1,6 +1,9 @@
 {
   "id": "speed-band-overhead-triceps",
   "name": "Speed Band Overhead Triceps",
+  "aliases": [
+    "banded overhead triceps extension"
+  ],
   "family": "triceps-extension",
   "variantGroup": "Overhead",
   "modality": "strength",

@@ -1,0 +1,33 @@
+{
+  "id": "hanging-oblique-knee-raise",
+  "name": "Hanging Oblique Knee Raise",
+  "aliases": [
+    "twisting hanging knee raise",
+    "hanging side knee raise"
+  ],
+  "family": "leg-raise",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "force": "pull",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [
+    "forearms",
+    "hip flexors"
+  ],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "instructions": [
+    "Hang from a pull-up bar with straight arms and active shoulders. Keep your legs together.",
+    "Bend your knees and raise them up and to one side, toward that elbow. Let your pelvis curl and turn with them.",
+    "Pause for a moment at the top without swinging.",
+    "Lower your legs slowly until they hang straight down.",
+    "Repeat on the other side and keep changing sides."
+  ],
+  "images": [],
+  "video": null
+}
