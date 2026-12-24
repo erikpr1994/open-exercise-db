@@ -16,9 +16,12 @@ about content.
   `vocab/` in the same PR. No code change is needed. An equipment entry is an
   object with a `name` and a `loading` characteristic — how the implement
   takes external load; use `null` when no category fits.
-- **The catalogue is English-only.** `aliases` holds alternative English names
-  for the same movement, for search. Do not add locale data; translation
-  belongs to consuming apps.
+- **English is the base language.** `aliases` holds alternative English names
+  for the same movement, for search. Every exercise also has a file in each
+  `translations/<language>/` folder. A machine translation is enough for a new
+  exercise: mark it `"reviewed": false`.
+- **Fix a translation.** Correct `translations/<language>/<id>.json`. Set
+  `"reviewed": true` when you speak the language and have read the whole file.
 - **Families are broad movement groups.** All squat variants — sumo, front,
   single-leg, box — belong to the one squat family. Use `variantGroup` for the
   finer label inside a family.
@@ -32,7 +35,7 @@ the same fields the schema needs. A maintainer then writes
 `exercises/<id>.json` from your answers and opens the pull request that
 closes the issue.
 
-All form content is English-only, like the rest of the catalogue.
+Write the form in English. The maintainer adds the translations.
 
 The issue form is generated. Do not edit
 `.github/ISSUE_TEMPLATE/new-exercise.yml` by hand; run

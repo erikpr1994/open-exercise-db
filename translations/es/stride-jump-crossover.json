@@ -1,0 +1,15 @@
+{
+  "id": "stride-jump-crossover",
+  "reviewed": false,
+  "name": "Salto de zancada cruzado",
+  "aliases": [
+    "salto cruzado en zancada",
+    "salto de zancada cruzando"
+  ],
+  "instructions": [
+    "Ponte de pie al lado de un cajón con el pie interior encima de él, cerca del borde.",
+    "Empieza balanceando los brazos hacia arriba mientras empujas con la pierna de arriba, saltando hacia arriba lo más alto posible. Intenta llevar la rodilla contraria hacia arriba.",
+    "Aterriza en la posición contraria a la de salida, al otro lado del cajón. El pie que estaba inicialmente en el cajón quedará ahora en el suelo, con el pie contrario ahora en el cajón.",
+    "Repite el movimiento, cruzando de nuevo hacia el otro lado."
+  ]
+}

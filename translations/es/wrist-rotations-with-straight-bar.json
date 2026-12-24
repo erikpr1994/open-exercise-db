@@ -1,0 +1,14 @@
+{
+  "id": "wrist-rotations-with-straight-bar",
+  "reviewed": false,
+  "name": "Rotaciones de muñeca con barra recta",
+  "aliases": [
+    "rotaciones de muneca con barra",
+    "giros de muneca con barra"
+  ],
+  "instructions": [
+    "Sujeta una barra con las dos manos y las palmas hacia abajo; las manos separadas aproximadamente a la anchura de los hombros. Esta será tu posición inicial.",
+    "Alternando entre las dos manos, realiza el movimiento extendiendo la muñeca como si enrollaras un periódico. Continúa alternando de un lado a otro hasta el fallo.",
+    "Invierte el movimiento flexionando la muñeca y enrollando en la dirección contraria. Continúa el movimiento alternando hasta el fallo."
+  ]
+}

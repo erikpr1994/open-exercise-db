@@ -1,0 +1,14 @@
+{
+  "id": "physiological-sigh",
+  "reviewed": false,
+  "name": "Suspiro fisiológico",
+  "aliases": [
+    "doble inhalación"
+  ],
+  "instructions": [
+    "Siéntate o ponte de pie en una postura cómoda.",
+    "Inspira por la nariz hasta que los pulmones estén casi llenos.",
+    "Haz una segunda inspiración, más corta, por la nariz para llenar del todo los pulmones.",
+    "Suelta el aire despacio y del todo por la boca y empieza la siguiente ronda."
+  ]
+}

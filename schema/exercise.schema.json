@@ -35,7 +35,7 @@
     },
     "aliases": {
       "type": "array",
-      "description": "Alternative English names for the same movement, for search. The catalogue's base language is English; translation is a consumer concern.",
+      "description": "Alternative English names for the same movement, for search. Names in other languages live in translations/.",
       "items": { "type": "string", "minLength": 1 },
       "uniqueItems": true
     },

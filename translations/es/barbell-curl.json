@@ -1,0 +1,16 @@
+{
+  "id": "barbell-curl",
+  "reviewed": false,
+  "name": "Curl con barra",
+  "aliases": [
+    "curl con barra",
+    "curl de bíceps con barra"
+  ],
+  "instructions": [
+    "Ponte de pie con el torso erguido mientras sujetas una barra con un agarre a la anchura de los hombros. Las palmas de las manos deben mirar hacia delante y los codos deben estar cerca del torso. Esta será tu posición inicial.",
+    "Mientras mantienes los brazos inmóviles, flexiona el peso hacia delante y contrae los bíceps mientras espiras. Consejo: solo deben moverse los antebrazos.",
+    "Continúa el movimiento hasta que los bíceps estén totalmente contraídos y la barra quede a la altura del hombro. Mantén la posición contraída un segundo y aprieta los bíceps con fuerza.",
+    "Empieza a bajar despacio la barra a la posición inicial mientras inspiras.",
+    "Repite el número de repeticiones recomendado."
+  ]
+}

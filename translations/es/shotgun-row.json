@@ -1,0 +1,15 @@
+{
+  "id": "shotgun-row",
+  "reviewed": false,
+  "name": "Remo escopeta",
+  "aliases": [
+    "remo a un brazo en polea de pie",
+    "remo unilateral de pie en polea"
+  ],
+  "instructions": [
+    "Engancha una sola empuñadura a una polea baja.",
+    "Después de seleccionar el peso correcto, colócate de pie a un par de pies de distancia con una postura muy abierta en zancada. El brazo debe estar extendido y el hombro adelantado. Esta será tu posición inicial.",
+    "Ejecuta el movimiento retrayendo el hombro y flexionando el codo. Mientras tiras, supina la muñeca, girando la palma hacia arriba conforme avanzas.",
+    "Después de una pausa breve, vuelve a la posición inicial."
+  ]
+}

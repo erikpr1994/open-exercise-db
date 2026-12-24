@@ -1,0 +1,17 @@
+{
+  "id": "assault-bike",
+  "reviewed": false,
+  "name": "Bici de asalto",
+  "aliases": [
+    "assault bike",
+    "bici asalto"
+  ],
+  "instructions": [
+    "Ajusta el asiento para que la rodilla tenga una ligera flexión en el punto bajo del pedaleo.",
+    "Agarra ambos mangos y coloca los pies en los pedales.",
+    "Impulsa los pedales con las piernas mientras empujas y tiras de los mangos con los brazos al mismo tiempo.",
+    "Mantén un ritmo firme y controlado al empezar, ya que la resistencia del ventilador aumenta cuanto más fuerte empujas.",
+    "En intervalos, alterna esfuerzos cortos a tope con un ritmo más fácil de recuperación.",
+    "Mantén el core apretado y el torso erguido durante todo el movimiento para evitar rebotes excesivos."
+  ]
+}

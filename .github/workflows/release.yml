@@ -27,7 +27,7 @@ jobs:
         run: node scripts/release-notes.mjs > release-notes.md
       - run: >
           gh release create "$GITHUB_REF_NAME"
-          dist/exercises.json dist/families.json
+          dist/exercises.json dist/families.json dist/translations.json
           --title "$GITHUB_REF_NAME"
           --notes-file release-notes.md
           --generate-notes

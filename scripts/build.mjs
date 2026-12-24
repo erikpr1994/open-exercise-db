@@ -71,6 +71,18 @@ const exercises = (await readCollection("exercises")).map((exercise) => ({
 }));
 const families = await readCollection("families");
 
+const translations = {};
+const languages = (await readdir(path.join(root, "translations")))
+  .filter((name) => !name.startsWith("."))
+  .sort();
+for (const language of languages) {
+  translations[language] = Object.fromEntries(
+    (await readCollection(`translations/${language}`)).map(
+      ({ id, ...texts }) => [id, texts],
+    ),
+  );
+}
+
 const dist = path.join(root, "dist");
 await mkdir(dist, { recursive: true });
 await writeFile(
@@ -81,7 +93,11 @@ await writeFile(
   path.join(dist, "families.json"),
   `${JSON.stringify(families, null, 2)}\n`,
 );
+await writeFile(
+  path.join(dist, "translations.json"),
+  `${JSON.stringify(translations, null, 2)}\n`,
+);
 
 console.log(
-  `Wrote ${exercises.length} exercise(s) to dist/exercises.json and ${families.length} family(ies) to dist/families.json.`,
+  `Wrote ${exercises.length} exercise(s) to dist/exercises.json, ${families.length} family(ies) to dist/families.json and ${languages.length} language(s) to dist/translations.json.`,
 );

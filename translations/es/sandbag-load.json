@@ -1,0 +1,14 @@
+{
+  "id": "sandbag-load",
+  "reviewed": false,
+  "name": "Carga de saco de arena",
+  "aliases": [
+    "carga de sandbag"
+  ],
+  "instructions": [
+    "Para cargar sacos de arena u otros objetos, empieza con los implementos colocados a cierta distancia de la plataforma de carga, normalmente 50 pies.",
+    "Empieza levantando el saco de arena. Los sacos de arena son muy incómodos, y la forma de levantarlos puede variar según el saco concreto que se use. Abrázalo lo máximo posible y extiende las caderas y las rodillas para subirlo bien alto. Normalmente no se permite cargarlo al hombro.",
+    "Ve lo más rápido posible hasta la plataforma y cárgalo, extendiendo las caderas, las rodillas y los tobillos para subirlo tan alto como puedas. Colócalo sobre la plataforma y asegúrate de que no se caiga.",
+    "Vuelve a la posición inicial para recoger el siguiente saco de arena, y repite hasta completar la prueba."
+  ]
+}

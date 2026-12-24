@@ -1,0 +1,17 @@
+{
+  "id": "shuttle-run",
+  "reviewed": false,
+  "name": "Carrera de lanzadera",
+  "aliases": [
+    "shuttle run",
+    "carrera de relevos cortos"
+  ],
+  "instructions": [
+    "Colócate a caballo sobre una línea central, con otras dos líneas o conos a la misma distancia a cada lado.",
+    "Empieza en una postura baja y lista en la línea central.",
+    "Sprinta hacia un lado y toca la línea.",
+    "Cambia de dirección y sprinta hasta la línea del extremo contrario, tocándola.",
+    "Cambia de dirección otra vez y sprinta de vuelta atravesando la línea de salida.",
+    "Registra el tiempo total."
+  ]
+}

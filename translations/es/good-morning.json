@@ -1,0 +1,14 @@
+{
+  "id": "good-morning",
+  "reviewed": false,
+  "name": "Buenos días",
+  "aliases": [
+    "buenos dias",
+    "buenos dias con barra"
+  ],
+  "instructions": [
+    "Empieza con una barra en un rack a la altura de los hombros. Apoya la barra sobre la parte posterior de los hombros como harías en una sentadilla de fuerza, no encima de los hombros. Mantén la espalda tensa, las escápulas juntas y las rodillas ligeramente flexionadas. Da un paso atrás para salir del rack.",
+    "Empieza flexionando las caderas, llevándolas hacia atrás mientras te inclinas hasta casi la paralela. Mantén la espalda arqueada y la columna cervical bien alineada.",
+    "Invierte el movimiento extendiendo las caderas con los glúteos y los isquiotibiales. Continúa hasta que hayas vuelto a la posición inicial."
+  ]
+}

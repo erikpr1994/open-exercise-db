@@ -1,0 +1,16 @@
+{
+  "id": "plate-pinch",
+  "reviewed": false,
+  "name": "Pinza con discos",
+  "aliases": [
+    "agarre de pinza",
+    "pinza con disco"
+  ],
+  "instructions": [
+    "Coge dos discos de borde ancho y júntalos con las caras lisas hacia fuera",
+    "Usa los dedos para agarrar la parte exterior del disco y el pulgar para el otro lado, sujetando así los dos discos juntos. Esta es la posición inicial.",
+    "Aprieta el disco con los dedos y el pulgar. Aguanta esta posición tanto tiempo como puedas.",
+    "Repite el número de series recomendado en tu programa.",
+    "Cambia de brazo y repite los movimientos."
+  ]
+}

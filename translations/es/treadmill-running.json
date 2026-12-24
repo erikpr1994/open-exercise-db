@@ -1,0 +1,17 @@
+{
+  "id": "treadmill-running",
+  "reviewed": false,
+  "name": "Carrera en cinta",
+  "aliases": [
+    "cinta de correr",
+    "treadmill"
+  ],
+  "instructions": [
+    "Arranca la cinta a una velocidad de marcha lenta y súbete, sin apoyarte en la consola una vez en movimiento.",
+    "Mantente erguido con la columna neutra, la mirada al frente y los hombros relajados lejos de las orejas.",
+    "Sube la velocidad poco a poco hasta tu ritmo objetivo, aterrizando de mediopié bajo las caderas en lugar de alargar el paso hacia delante.",
+    "Balancea los brazos de forma natural con unos 90 grados de flexión, con zancadas cortas y rápidas en lugar de largas y pesadas.",
+    "Mantente centrado en la cinta, sin apretarte contra la consola delantera, para conservar tu zancada natural completa.",
+    "Reduce la velocidad de forma gradual antes de bajarte; no detengas la cinta de golpe mientras vas a ritmo."
+  ]
+}

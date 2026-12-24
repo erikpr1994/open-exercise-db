@@ -1,0 +1,16 @@
+{
+  "id": "toy-soldier",
+  "reviewed": false,
+  "name": "Soldadito",
+  "aliases": [
+    "toy soldier",
+    "patada de soldadito"
+  ],
+  "instructions": [
+    "Ponte erguido con los brazos extendidos hacia delante a la altura de los hombros.",
+    "Marcha hacia delante y lanza una pierna casi recta hacia arriba para tocar la mano contraria.",
+    "Mantén la rodilla blanda, no bloqueada, y el torso erguido. No te pliegues en una sentadilla.",
+    "Baja la pierna y da el paso sobre ese pie.",
+    "Alterna las piernas mientras caminas, emparejando cada patada con la mano contraria."
+  ]
+}

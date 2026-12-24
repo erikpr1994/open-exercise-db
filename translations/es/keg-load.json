@@ -1,0 +1,15 @@
+{
+  "id": "keg-load",
+  "reviewed": false,
+  "name": "Carga de barril",
+  "aliases": [
+    "cargar barril",
+    "carga de keg"
+  ],
+  "instructions": [
+    "Para cargar los barriles, coloca el número deseado a cierta distancia de la plataforma de carga, normalmente entre 30 y 50 pies.",
+    "Empieza agarrando el asa cercana del primer barril e inclínalo de lado para agarrar el borde opuesto de la base del barril. Levanta el barril hasta el pecho.",
+    "Cuanto más alto puedas colocar el barril, más rápido podrás desplazarte hasta la plataforma. Normalmente no está permitido apoyarlo en el hombro. Asegúrate de mantener un agarre firme sobre el barril. Muévete lo más rápido posible hasta la plataforma y cárgalo, extendiendo caderas, rodillas y tobillos para llevarlo lo más alto posible.",
+    "Vuelve a la posición inicial para recoger el siguiente barril y repite hasta completar la prueba."
+  ]
+}

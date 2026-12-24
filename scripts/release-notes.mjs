@@ -27,6 +27,18 @@ export function computeDataChanges(current, released) {
   return { added, removed, modified };
 }
 
+export function translationLines(current, released) {
+  return Object.entries(current).flatMap(([language, texts]) => {
+    const before = released[language] ?? {};
+    const changed = Object.keys(texts).filter(
+      (id) => JSON.stringify(texts[id]) !== JSON.stringify(before[id]),
+    ).length;
+    return changed === 0
+      ? []
+      : [`- \`${language}\`: ${changed} exercise(s) added or modified`];
+  });
+}
+
 export function formatDataChanges(current, added, removed, modified, tombstones) {
   const lines = ["## Data changes", ""];
   lines.push(
@@ -56,8 +68,9 @@ export function formatDataChanges(current, added, removed, modified, tombstones)
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const ROOT = fileURLToPath(new URL("..", import.meta.url));
-  const RELEASED_URL =
-    "https://github.com/erikpr1994/open-exercise-db/releases/latest/download/exercises.json";
+  const LATEST =
+    "https://github.com/erikpr1994/open-exercise-db/releases/latest/download";
+  const RELEASED_URL = `${LATEST}/exercises.json`;
 
   const current = JSON.parse(readFileSync(join(ROOT, "dist", "exercises.json"), "utf8"));
 
@@ -78,4 +91,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 
   const { added, removed, modified } = computeDataChanges(current, released);
   console.log(formatDataChanges(current, added, removed, modified, tombstones));
+
+  const translations = JSON.parse(
+    readFileSync(join(ROOT, "dist", "translations.json"), "utf8"),
+  );
+  const held = await fetch(`${LATEST}/translations.json`);
+  if (!held.ok && held.status !== 404) {
+    throw new Error(`${LATEST}/translations.json answered ${held.status}`);
+  }
+  const lines = translationLines(translations, held.ok ? await held.json() : {});
+  if (lines.length > 0) {
+    console.log(["", "### Translations", "", ...lines].join("\n"));
+  }
 }

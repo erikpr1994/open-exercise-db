@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { checkAliasCollisions, checkNotRemoved } from "./validate.mjs";
+import {
+  checkAliasCollisions,
+  checkNotRemoved,
+  checkTranslations,
+} from "./validate.mjs";
 
 function entry(file, name, aliases) {
   return { file, data: { name, aliases } };
@@ -76,4 +80,38 @@ test("rejects an id that reuses a tombstoned id", () => {
   );
   assert.equal(errors.length, 1);
   assert.match(errors[0].message, /tombstoned/);
+});
+
+function translationErrors(translations) {
+  const errors = [];
+  const text = (dir) => (data) => ({ file: `${dir}/${data.id}.json`, data });
+  checkTranslations(
+    "es",
+    translations.map(text("translations/es")),
+    [{ id: "squat", instructions: ["Stand.", "Squat."] }].map(text("exercises")),
+    (file) => errors.push(file),
+  );
+  return errors;
+}
+
+test("accepts a translation with one step for each English step", () => {
+  assert.deepEqual(
+    translationErrors([{ id: "squat", instructions: ["De pie.", "Baja."] }]),
+    [],
+  );
+});
+
+test("rejects a missing translation, a lost step and an unknown id", () => {
+  assert.deepEqual(translationErrors([]), ["exercises/squat.json"]);
+  assert.deepEqual(
+    translationErrors([{ id: "squat", instructions: ["Baja."] }]),
+    ["translations/es/squat.json"],
+  );
+  assert.deepEqual(
+    translationErrors([
+      { id: "squat", instructions: ["De pie.", "Baja."] },
+      { id: "flying-carpet", instructions: [] },
+    ]),
+    ["translations/es/flying-carpet.json"],
+  );
 });
