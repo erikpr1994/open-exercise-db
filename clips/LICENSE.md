@@ -8,7 +8,7 @@ The looping 3D clips and their stills are © Peak Health and licensed under
 You can copy, change and use the clips, also in a commercial product, when you
 give credit. This line is enough, where a reader can find it:
 
-> Exercise clips by [Peak Health](https://peakhealth.es), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+> Exercise clips © [Peak Health](https://peakhealth.es), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 If you changed the clips, say so.
 

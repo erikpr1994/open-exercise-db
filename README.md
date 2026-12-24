@@ -46,7 +46,7 @@ pair each name with a `loading` characteristic
 
 ## Consuming the data
 
-Each release ships `exercises.json` — every exercise merged into a single
+Each data release (`v*`) ships `exercises.json` — every exercise merged into a single
 array, with derived fields (such as loaded joint regions) computed at build
 time. Consume releases, not `main`. Released ids are stable. A set
 measurement type, laterality or directionality changes only as a correction
