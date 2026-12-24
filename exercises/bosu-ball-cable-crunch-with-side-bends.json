@@ -14,6 +14,7 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Connect a standard handle to each arm of a cable machine, and position them in the most downward position.",
     "Grab a Bosu Ball and position it in front and center of the cable machine.",
