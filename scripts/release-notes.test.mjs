@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { computeDataChanges, formatDataChanges } from "./release-notes.mjs";
+import {
+  computeDataChanges,
+  formatDataChanges,
+  translationLines,
+} from "./release-notes.mjs";
 
 const squat = { id: "squat", name: "Squat", equipment: "barbell" };
 const lunge = { id: "lunge", name: "Lunge", equipment: "body only" };
@@ -49,4 +53,16 @@ test("omits a section for a category with no entries", () => {
   assert.doesNotMatch(markdown, /### Added/);
   assert.doesNotMatch(markdown, /### Removed/);
   assert.doesNotMatch(markdown, /### Modified/);
+});
+
+test("counts the new and the changed texts of each language, and names no unchanged one", () => {
+  const es = { squat: { name: "Sentadilla" }, lunge: { name: "Zancada" } };
+  assert.deepEqual(translationLines({ es }, {}), [
+    "- `es`: 2 exercise(s) added or modified",
+  ]);
+  assert.deepEqual(
+    translationLines({ es }, { es: { ...es, lunge: { name: "Estocada" } } }),
+    ["- `es`: 1 exercise(s) added or modified"],
+  );
+  assert.deepEqual(translationLines({ es }, { es }), []);
 });

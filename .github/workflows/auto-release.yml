@@ -12,6 +12,7 @@ on:
     paths:
       - "exercises/**"
       - "families/**"
+      - "translations/**"
       - "vocab/**"
       - "schema/**"
       - "removed-exercises.json"
@@ -49,9 +50,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           changed=true
-          if gh release download --pattern "exercises.json" --pattern "families.json" --dir released 2>/dev/null; then
+          if gh release download --pattern "exercises.json" --pattern "families.json" --pattern "translations.json" --dir released 2>/dev/null; then
             if cmp -s dist/exercises.json released/exercises.json &&
-              cmp -s dist/families.json released/families.json; then
+              cmp -s dist/families.json released/families.json &&
+              cmp -s dist/translations.json released/translations.json; then
               changed=false
             fi
           fi
@@ -96,7 +98,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: >
           gh release create "${{ steps.version.outputs.next }}"
-          dist/exercises.json dist/families.json
+          dist/exercises.json dist/families.json dist/translations.json
           --title "${{ steps.version.outputs.next }}"
           --notes-file release-notes.md
           --generate-notes

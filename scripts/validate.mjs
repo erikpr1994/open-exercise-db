@@ -194,6 +194,35 @@ function normalizeName(value) {
   return value.trim().toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
+export function checkTranslations(language, translations, exercises, report) {
+  const translated = new Map(
+    translations.map((entry) => [entry.data.id, entry]),
+  );
+  const ids = new Set(exercises.map((entry) => entry.data.id));
+  for (const entry of translations) {
+    if (!ids.has(entry.data.id)) {
+      report(entry.file, `no exercise has the id "${entry.data.id}"`);
+    }
+  }
+  for (const { file, data } of exercises) {
+    const entry = translated.get(data.id);
+    if (entry === undefined) {
+      report(
+        file,
+        `has no translation; add translations/${language}/${data.id}.json, a machine translation with "reviewed": false is enough`,
+      );
+      continue;
+    }
+    const steps = entry.data.instructions?.length;
+    if (steps !== data.instructions?.length) {
+      report(
+        entry.file,
+        `holds ${steps} step(s) and ${file} holds ${data.instructions?.length}; translate each English step`,
+      );
+    }
+  }
+}
+
 export function checkNotRemoved(entries, removedIds, report) {
   for (const entry of entries) {
     const { id } = entry.data;
@@ -241,6 +270,22 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 
   const exercises = await readCollection("exercises");
   const families = await readCollection("families");
+  const validateTranslation = await compileValidator(
+    ajv,
+    "translation.schema.json",
+  );
+  const languages = (await readdir(path.join(root, "translations"))).filter(
+    (name) => !name.startsWith("."),
+  );
+
+  for (const language of languages) {
+    const translations = await readCollection(`translations/${language}`);
+    for (const entry of translations) {
+      reportSchemaErrors(entry, validateTranslation);
+      checkFileName(entry);
+    }
+    checkTranslations(language, translations, exercises, report);
+  }
 
   for (const entry of families) {
     reportSchemaErrors(entry, validateFamily);
@@ -268,7 +313,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   checkNotRemoved(exercises, removedIds, report);
 
   console.log(
-    `Validated ${exercises.length} exercise file(s) and ${families.length} family file(s).`,
+    `Validated ${exercises.length} exercise file(s) and ${families.length} family file(s), each exercise in ${languages.length} more language(s).`,
   );
 
   if (errors.length > 0) {

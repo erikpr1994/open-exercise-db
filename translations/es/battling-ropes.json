@@ -1,0 +1,15 @@
+{
+  "id": "battling-ropes",
+  "reviewed": false,
+  "name": "Cuerdas de batalla",
+  "aliases": [
+    "battle ropes",
+    "cuerdas de batalla"
+  ],
+  "instructions": [
+    "Para este ejercicio necesitas una cuerda pesada anclada por su centro a 15-20 pies de distancia. De pie delante de la cuerda, toma un extremo en cada mano con los brazos extendidos a los lados. Esta será tu posición inicial.",
+    "Inicia el movimiento elevando rápidamente un brazo hasta la altura del hombro, lo más rápido que puedas.",
+    "Mientras dejas caer ese brazo a la posición inicial, eleva el lado contrario.",
+    "Continúa alternando los brazos izquierdo y derecho, y agita las cuerdas arriba y abajo lo más rápido que puedas."
+  ]
+}

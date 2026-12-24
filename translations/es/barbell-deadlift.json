@@ -1,0 +1,16 @@
+{
+  "id": "barbell-deadlift",
+  "reviewed": false,
+  "name": "Peso muerto con barra",
+  "aliases": [
+    "peso muerto",
+    "peso muerto con barra"
+  ],
+  "instructions": [
+    "Ponte de pie delante de una barra cargada.",
+    "Mientras mantienes la espalda lo más recta posible, flexiona las rodillas, inclínate hacia delante y agarra la barra con un agarre prono medio (a la anchura de los hombros). Esta será la posición inicial del ejercicio. Consejo: si te cuesta sujetar la barra con este agarre, usa un agarre mixto o unas cinchas de muñeca.",
+    "Mientras sujetas la barra, inicia el levantamiento empujando con las piernas mientras al mismo tiempo llevas el torso a la posición erguida y espiras. En la posición erguida, saca pecho y contrae la espalda juntando las escápulas. Piensa en cómo se ven los soldados cuando están firmes.",
+    "Vuelve a la posición inicial flexionando las rodillas mientras al mismo tiempo inclinas el torso hacia delante desde la cintura y mantienes la espalda recta. Cuando los discos de la barra tocan el suelo, estás de vuelta en la posición inicial y listo para realizar otra repetición.",
+    "Realiza el número de repeticiones prescrito en el programa."
+  ]
+}

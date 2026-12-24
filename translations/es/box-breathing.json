@@ -1,0 +1,16 @@
+{
+  "id": "box-breathing",
+  "reviewed": false,
+  "name": "Respiración cuadrada",
+  "aliases": [
+    "respiración en caja",
+    "respiración box"
+  ],
+  "instructions": [
+    "Siéntate o túmbate en una postura cómoda y relaja los hombros.",
+    "Inspira despacio por la nariz durante cuatro segundos.",
+    "Aguanta la respiración durante cuatro segundos.",
+    "Suelta el aire despacio por la boca durante cuatro segundos.",
+    "Aguanta con los pulmones vacíos durante cuatro segundos y empieza la siguiente ronda."
+  ]
+}

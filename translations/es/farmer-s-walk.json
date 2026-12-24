@@ -1,0 +1,14 @@
+{
+  "id": "farmer-s-walk",
+  "reviewed": false,
+  "name": "Paseo del granjero",
+  "aliases": [
+    "caminata del granjero",
+    "paseo del granjero"
+  ],
+  "instructions": [
+    "Hay varios implementos que se pueden usar para el paseo del granjero. También se puede hacer con mancuernas pesadas o barras cortas si no dispones de estos implementos. Empieza de pie entre los implementos.",
+    "Después de agarrar las asas, levántalas empujando con los talones, y mantén la espalda recta y la cabeza alta.",
+    "Camina dando pasos cortos y rápidos, y no olvides respirar. Recorre una distancia determinada, normalmente de 50 a 100 pies, lo más rápido posible."
+  ]
+}

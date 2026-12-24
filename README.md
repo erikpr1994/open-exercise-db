@@ -18,8 +18,9 @@ and images, and adds a curation layer on top:
 - **Laterality** — bilateral or unilateral, so apps can track left/right sides.
 - **Demo videos** — a YouTube URL per exercise.
 - **Aliases** — alternative English names for the same movement, so search
-  matches common phrasings. The catalogue is English-only by design;
-  translation belongs to consuming apps.
+  matches common phrasings.
+- **Translations** — the name, aliases and steps of every exercise in Spanish.
+  Each file says if a person has read it; the rest are machine translations.
 - **A richer equipment vocabulary** — the upstream `other` bucket resolved into
   real equipment types (trap bar, sled, suspension trainer, …), each with a
   `loading` characteristic that tells how the implement takes external load
@@ -28,13 +29,14 @@ and images, and adds a curation layer on top:
 ## Repository layout
 
 ```
-schema/     JSON Schema for exercise and family files
-vocab/      Controlled vocabularies (muscles, equipment, categories, …)
-exercises/  One JSON file per exercise, named by slug
-families/   One JSON file per family, named by slug
-images/     Exercise photos: images/<exercise-id>/<n>.jpg
-clips/      Licence of the 3D clips, which ship as releases
-scripts/    Validation and build tooling
+schema/        JSON Schema for exercise, family and translation files
+vocab/         Controlled vocabularies (muscles, equipment, categories, …)
+exercises/     One JSON file per exercise, named by slug
+families/      One JSON file per family, named by slug
+translations/  One folder per language, one JSON file per exercise
+images/        Exercise photos: images/<exercise-id>/<n>.jpg
+clips/         Licence of the 3D clips, which ship as releases
+scripts/       Validation and build tooling
 ```
 
 Fields whose values must come from a vocabulary are marked with `x-vocab` in the
@@ -48,7 +50,9 @@ pair each name with a `loading` characteristic
 
 Each data release (`v*`) ships `exercises.json` — every exercise merged into a single
 array, with derived fields (such as loaded joint regions) computed at build
-time. Consume releases, not `main`. Released ids are stable. A set
+time. It also ships `translations.json`: for each language, the `name`,
+`aliases`, `instructions` and `reviewed` mark of each exercise, keyed by id.
+Consume releases, not `main`. Released ids are stable. A set
 measurement type, laterality or directionality changes only as a correction
 listed in `corrected-exercises.json`: CI compares every change against the
 latest release and fails on any other change, so consumers can take the

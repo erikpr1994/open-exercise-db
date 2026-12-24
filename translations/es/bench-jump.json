@@ -1,0 +1,15 @@
+{
+  "id": "bench-jump",
+  "reviewed": false,
+  "name": "Salto al banco",
+  "aliases": [
+    "salto al banco"
+  ],
+  "instructions": [
+    "Empieza con un cajón o un banco a 1-2 pies delante de ti. Ponte de pie con los pies a la anchura de los hombros. Esta será tu posición inicial.",
+    "Haz una sentadilla corta para preparar el salto; lleva los brazos hacia atrás.",
+    "Rebota desde esa posición, extendiendo caderas, rodillas y tobillos para saltar lo más alto posible. Lleva los brazos hacia delante y hacia arriba.",
+    "Salta por encima del banco y aterriza con las rodillas flexionadas, absorbiendo el impacto con las piernas.",
+    "Gírate y ponte en la dirección contraria, y después salta de nuevo por encima del banco."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spider-crawl",
+  "reviewed": false,
+  "name": "Marcha de araña",
+  "aliases": [
+    "caminata de araña"
+  ],
+  "instructions": [
+    "Empieza en posición boca abajo en el suelo. Soporta tu peso sobre las manos y las puntas de los pies, con los pies juntos y el cuerpo recto. Los brazos deben estar flexionados a 90 grados. Esta será tu posición inicial.",
+    "Inicia el movimiento despegando un pie del suelo. Rota la pierna hacia fuera y lleva la rodilla hacia el codo, tan adelante como sea posible.",
+    "Devuelve esta pierna a la posición inicial y repite con el lado contrario."
+  ]
+}

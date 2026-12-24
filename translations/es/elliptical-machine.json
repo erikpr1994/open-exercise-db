@@ -1,0 +1,17 @@
+{
+  "id": "elliptical-machine",
+  "reviewed": false,
+  "name": "Elíptica",
+  "aliases": [
+    "elíptica",
+    "entrenador elíptico"
+  ],
+  "instructions": [
+    "Sube a los pedales y sujeta las asas con suavidad para el equilibrio, o las asas móviles de los brazos si quieres una versión de cuerpo completo.",
+    "Mantén el tronco erguido y la columna neutra; no te apoyes en la consola ni te encorves sobre las asas.",
+    "Mueve los pedales en una elipse suave a una cadencia constante que puedas sostener.",
+    "Mantén el core apretado y los pasos silenciosos y controlados, sin rebotar en los pedales.",
+    "Empuja con todo el pie en cada zancada y reparte el esfuerzo por igual entre las dos piernas.",
+    "Reduce el ritmo poco a poco antes de bajarte, en vez de parar de golpe."
+  ]
+}

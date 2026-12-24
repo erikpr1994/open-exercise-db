@@ -1,0 +1,15 @@
+{
+  "id": "car-drivers",
+  "reviewed": false,
+  "name": "Giro de volante con disco",
+  "aliases": [
+    "volante con disco",
+    "giros de volante con disco"
+  ],
+  "instructions": [
+    "De pie y erguido, sujeta un disco de barra con ambas manos en las posiciones de las 3 y las 9 en punto. Las palmas deben mirarse entre sí y los brazos deben estar extendidos rectos delante de ti. Esta será tu posición inicial.",
+    "Inicia el movimiento girando el disco todo lo que puedas hacia un lado. Usa el mismo tipo de movimiento que usarías para girar un volante hacia un lado.",
+    "Invierte el movimiento y gíralo del todo hacia el lado contrario.",
+    "Repite durante el número de repeticiones recomendado."
+  ]
+}

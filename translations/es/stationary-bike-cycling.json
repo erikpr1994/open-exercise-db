@@ -1,0 +1,18 @@
+{
+  "id": "stationary-bike-cycling",
+  "reviewed": false,
+  "name": "Ciclismo en bici estática",
+  "aliases": [
+    "ciclismo en bici estatica",
+    "bici estatica",
+    "spinning"
+  ],
+  "instructions": [
+    "Ajusta la altura del sillín al nivel del hueso de la cadera para que la rodilla conserve una ligera flexión en el punto bajo del pedal.",
+    "Siéntate con la espalda plana y el pecho abierto, alcanzando el manillar con solo una ligera flexión de los codos.",
+    "Empieza a pedalear en círculos suaves y completos, en lugar de pisar con fuerza en cada golpe.",
+    "Sube a una cadencia de unas 80 a 100 revoluciones por minuto a tu resistencia objetivo.",
+    "Mantén las caderas quietas sobre el sillín; para y baja la resistencia si empiezas a balancearte o a rebotar.",
+    "Enfría bajando la resistencia y la cadencia de forma gradual antes de bajarte."
+  ]
+}

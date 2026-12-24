@@ -1,0 +1,17 @@
+{
+  "id": "stair-climber",
+  "reviewed": false,
+  "name": "Escaladora",
+  "aliases": [
+    "stair climber",
+    "maquina de escaleras"
+  ],
+  "instructions": [
+    "Súbete y sujeta las barras con suavidad solo para el equilibrio, no para apoyar tu peso.",
+    "Mantente erguido con la columna neutra; no te inclines hacia delante ni te encorves sobre la consola.",
+    "Empuja con todo el pie, priorizando el talón para cargar más glúteos e isquiotibiales que cuádriceps.",
+    "Da pasos completos a un ritmo constante y sostenible, en lugar de pasos cortos y parciales.",
+    "Mantén el core apretado para evitar que el torso rote con cada paso.",
+    "Reduce el ritmo de forma gradual antes de bajarte, en lugar de parar de golpe."
+  ]
+}

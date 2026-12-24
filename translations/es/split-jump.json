@@ -1,0 +1,16 @@
+{
+  "id": "split-jump",
+  "reviewed": false,
+  "name": "Salto en tijera",
+  "aliases": [
+    "salto en tijera",
+    "zancada con salto"
+  ],
+  "instructions": [
+    "Colócate en posición de zancada con un pie adelantado y la rodilla flexionada, y la rodilla trasera casi tocando el suelo.",
+    "Asegúrate de que la rodilla adelantada quede sobre la línea media del pie.",
+    "Extendiendo ambas piernas, salta lo más alto posible, balanceando los brazos para ganar impulso.",
+    "Al saltar, junta los pies y vuelve a llevarlos a sus posiciones iniciales al aterrizar.",
+    "Absorbe el impacto volviendo a la posición inicial."
+  ]
+}

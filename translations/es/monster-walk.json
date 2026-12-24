@@ -1,0 +1,13 @@
+{
+  "id": "monster-walk",
+  "reviewed": false,
+  "name": "Marcha del monstruo",
+  "aliases": [
+    "caminata de monstruo"
+  ],
+  "instructions": [
+    "Coloca una banda elástica alrededor de los dos tobillos y otra alrededor de las dos rodillas. Debe haber tensión suficiente para que queden tensas con los pies a la anchura de los hombros.",
+    "Para empezar, da pasos cortos hacia delante alternando el pie izquierdo y el derecho.",
+    "Después de varios pasos, haz justo lo contrario y camina hacia atrás hasta donde empezaste."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "balance-board",
+  "reviewed": false,
+  "name": "Tabla de equilibrio",
+  "aliases": [
+    "tabla de equilibrio"
+  ],
+  "instructions": [
+    "Coloca una tabla de equilibrio delante de ti.",
+    "Súbete a ella e intenta mantener el equilibrio.",
+    "Mantén el equilibrio todo el tiempo que quieras."
+  ]
+}

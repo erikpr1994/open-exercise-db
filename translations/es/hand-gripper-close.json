@@ -1,0 +1,17 @@
+{
+  "id": "hand-gripper-close",
+  "reviewed": false,
+  "name": "Cierre de gripper",
+  "aliases": [
+    "hand gripper",
+    "gripper"
+  ],
+  "instructions": [
+    "Sujeta el hand gripper en una mano con las asas apoyadas en la base de los dedos, no hundidas en la palma.",
+    "Envuelve los dedos y el pulgar alrededor de las asas y deja la muñeca recta y en posición neutra.",
+    "Aprieta las asas con el máximo esfuerzo hasta que se toquen, manteniendo la muñeca bloqueada y recta en todo momento.",
+    "Mantén la posición cerrada un instante y luego suelta con control, sin dejar que las asas se abran de golpe.",
+    "Reajusta el agarre entre repeticiones para que el contacto siga en la base de los dedos.",
+    "Completa todas las repeticiones con una mano antes de cambiar a la otra."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sled-pull",
+  "reviewed": false,
+  "name": "Tirón de trineo con cuerda",
+  "aliases": [
+    "tirar del trineo",
+    "trineo con cuerda",
+    "sled pull"
+  ],
+  "instructions": [
+    "Ata una cuerda larga a un trineo cargado. Ve hasta el otro extremo de la cuerda y ponte de cara al trineo.",
+    "Agarra la cuerda con las dos manos. Flexiona las rodillas, lleva las caderas atrás e inclínate un poco hacia atrás hasta que la cuerda quede tensa.",
+    "Tira de la cuerda hacia las caderas con una mano mientras la otra se adelanta para el siguiente agarre.",
+    "Sigue tirando, una mano tras otra, y mantén la cuerda tensa para que el trineo no se pare. Si tienes espacio, empuja con las piernas y da pasos cortos hacia atrás.",
+    "Continúa hasta que el trineo llegue a ti o se acabe el tiempo de la serie."
+  ]
+}

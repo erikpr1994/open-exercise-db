@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/erikpr1994/open-exercise-db/main/schema/translation.schema.json",
+  "title": "Translation",
+  "description": "The text of one exercise in one language. The file lives at translations/<language>/<id>.json, where <language> is an ISO 639-1 code.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "reviewed", "name", "instructions"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Id of the translated exercise. Also the file name."
+    },
+    "reviewed": {
+      "type": "boolean",
+      "description": "True when a person who speaks the language has read every text in the file. False marks a machine translation."
+    },
+    "name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "aliases": {
+      "type": "array",
+      "description": "Other names in this language, for search. They need not match the English aliases.",
+      "items": { "type": "string", "pattern": "\\S" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "instructions": {
+      "type": "array",
+      "description": "One step for each English step, in the same order.",
+      "items": { "type": "string", "pattern": "\\S" }
+    }
+  }
+}

@@ -1,9 +1,9 @@
 # CLAUDE.md
 
 Open, curated exercise database. One JSON file per exercise in
-`exercises/`, one per family in `families/`, controlled vocabularies in
-`vocab/`, JSON Schemas in `schema/`, tooling in `scripts/`. Public domain,
-except the 3D clips.
+`exercises/`, one per family in `families/`, one per exercise and language in
+`translations/`, controlled vocabularies in `vocab/`, JSON Schemas in
+`schema/`, tooling in `scripts/`. Public domain, except the 3D clips.
 
 ## Commands
 
@@ -38,9 +38,14 @@ These rules protect consumers of the released data. Never weaken them.
   To use a new value, add it to the vocabulary in the same pull request.
 - Families are broad movement groups. All squat variants belong to the one
   squat family; use `variantGroup` for finer labels.
-- The catalogue is English only. `aliases` holds common alternative English
-  names for search. An alias must not repeat the exercise name, and must
-  not repeat the canonical name of a different exercise.
+- English is the base language: `exercises/` holds only English. Each exercise
+  has a file in every `translations/<language>/` folder, with one step for each
+  English step. When you add an exercise or change its English steps, write the
+  translation in the same change. `"reviewed": false` marks a machine
+  translation: only a person who read the text sets it to `true`.
+- `aliases` holds common alternative English names for search. An alias must
+  not repeat the exercise name, and must not repeat the canonical name of a
+  different exercise.
 - JSON files use 2-space indentation and end with a newline. `aliases`
   goes directly after `name`.
 - Releases are automatic: a merge to `main` that changes the shipped data
