@@ -16,6 +16,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Sit on the floor and spread your legs out comfortably.",
     "Clean one kettlebell to your shoulder.",

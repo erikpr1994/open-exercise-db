@@ -22,6 +22,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Attach a single handle to a high pulley. Kneel below it on the knee of the working side, with the other foot flat in front of you. Use a pad under your knee.",
     "Hold the handle with your arm straight above you and let the cable pull your shoulder up into a stretch.",

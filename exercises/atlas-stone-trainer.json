@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "This trainer is effective for developing Atlas Stone strength for those who don't have access to stones, and are typically made from bar ends or heavy pipe.",
     "Begin by loading the desired weight onto the bar. Straddle the weight, wrapping your arms around the implement, bending at the hips.",

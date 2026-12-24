@@ -14,6 +14,7 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Hold a kettlebell by the handle.",
     "Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so, so that the palm faces forward.",

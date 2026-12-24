@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Lie face-down on an incline bench with your chest supported and your arms hanging straight down, holding a light dumbbell in each hand.",
     "Turn your palms to face each other.",

@@ -14,6 +14,7 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Connect a rope attachment to a high pulley cable and position a mat on the floor in front of it.",
     "Grab the rope with both hands and kneel approximately two feet back from the tower.",

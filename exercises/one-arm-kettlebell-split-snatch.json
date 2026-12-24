@@ -17,6 +17,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Hold a kettlebell in one hand by the handle.",
     "Squat towards the floor, and then reverse the motion, extending the hips, knees, and finally the ankles, to raise the kettlebell overhead.",

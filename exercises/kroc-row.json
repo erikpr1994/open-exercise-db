@@ -24,6 +24,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Brace your free hand on a bench or rack and pick up a heavy dumbbell with the working arm, hinging your torso forward.",
     "Start each rep with the arm fully extended and the shoulder allowed to stretch down toward the floor.",

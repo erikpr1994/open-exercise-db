@@ -17,6 +17,8 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Adjust the seat so that your legs are only slightly bent in the start position. The balls of your feet should be firmly on the platform.",
     "Select an appropriate weight, and grasp the handles. This will be your starting position.",

@@ -19,6 +19,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Sit on a Military Press Bench with a bar at shoulder level with a pronated grip (palms facing forward). Tip: Your grip should be wider than shoulder width and it should create a 90-degree angle between the forearm and the upper arm as the barbell goes down. This is your starting position.",
     "Once you pick up the barbell with the correct grip, lift the bar up over your head by locking your arms.",

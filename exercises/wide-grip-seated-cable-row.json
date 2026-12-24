@@ -23,6 +23,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Attach a long bar to a low cable. Sit down, put your feet on the platform and bend your knees a little.",
     "Hold the bar with an overhand grip, wider than your shoulders. Sit tall with your arms straight.",

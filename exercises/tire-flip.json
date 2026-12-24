@@ -27,6 +27,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Begin by gripping the bottom of the tire on the tread, and position your feet back a bit. Your chest should be driving into the tire.",
     "To lift the tire, extend through the hips, knees, and ankles, driving into the tire and up.",

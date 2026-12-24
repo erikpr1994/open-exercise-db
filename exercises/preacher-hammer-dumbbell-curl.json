@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Place the upper part of both arms on top of the preacher bench as you hold a dumbbell in each hand with the palms facing each other (neutral grip).",
     "As you breathe in, slowly lower the dumbbells until your upper arm is extended and the biceps is fully stretched.",

@@ -23,6 +23,7 @@
   "measurementType": "reps",
   "laterality": "unilateral",
   "directionality": "bidirectional",
+  "startsWith": "lifting",
   "instructions": [
     "Hang from a pull-up bar with your hands set wide, well outside shoulder width.",
     "Pull yourself up until your chin clears the bar, finishing close to one hand.",

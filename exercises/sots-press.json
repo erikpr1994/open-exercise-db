@@ -24,6 +24,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Take a snatch-width grip on the bar and set it across the back of your shoulders, below the traps.",
     "Sit down into the bottom of an overhead-squat-depth squat, keeping your torso upright and chest tall.",

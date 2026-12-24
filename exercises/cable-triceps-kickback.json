@@ -18,6 +18,8 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Attach a single handle to a low pulley. Stand facing the machine and take the handle in one hand with a pronated grip.",
     "Bend forward slightly at the hips and raise your upper arm until it is parallel to the floor, tucked close to your torso, with your forearm bent toward the pulley. This is your starting position.",

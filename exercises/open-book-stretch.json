@@ -22,6 +22,8 @@
   ],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "open",
   "instructions": [
     "Lie on one side, knees bent to 90 degrees and stacked, hips stacked.",
     "Extend both arms straight out in front at shoulder height, palms together.",

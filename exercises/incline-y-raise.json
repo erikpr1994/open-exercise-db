@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Set an adjustable bench to a 30 to 45 degree incline. Lie face down on the bench with a light dumbbell in each hand, arms hanging straight down toward the floor.",
     "Let your shoulder blades relax and round slightly forward. This is your starting position.",

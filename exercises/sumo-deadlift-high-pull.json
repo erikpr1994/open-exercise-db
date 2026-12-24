@@ -23,6 +23,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand with feet wider than shoulder width, toes turned slightly out, barbell over mid-foot.",
     "Hinge at the hips and bend the knees to grip the bar just inside the knees, back flat, chest up.",

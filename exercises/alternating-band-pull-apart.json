@@ -20,6 +20,8 @@
   ],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Hold a light band with both hands, arms straight out in front of you at shoulder height.",
     "Keep the elbows straight and pull the band apart toward your right side, moving the right hand out to the side.",

@@ -20,6 +20,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Position a bar into a landmine or in a corner to keep it from moving. Load an appropriate weight onto your end.",
     "Stand next to the bar, and take a grip with one hand close to the collar. Using your hips and legs, rise to a standing position.",

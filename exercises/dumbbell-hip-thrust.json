@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Sit on the floor with your upper back against the side of a bench. Bend your knees and put your feet flat on the floor, hip width apart.",
     "Rest one dumbbell across your hips and hold it with both hands.",

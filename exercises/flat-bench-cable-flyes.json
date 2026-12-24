@@ -17,6 +17,8 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "squeeze",
   "instructions": [
     "Position a flat bench between two low pulleys so that when you are laying on it, your chest will be lined up with the cable pulleys.",
     "Lay flat on the bench and keep your feet on the ground.",

@@ -18,6 +18,7 @@
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Anchor a resistance band at knee height and loop it behind one knee, facing the anchor.",
     "Step back until there is light tension in the band, staggering your feet for balance.",

@@ -21,6 +21,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Set a pulley to the lowest position and attach a single handle.",
     "Stand sideways to the machine with your feet shoulder-width apart and grasp the handle with the hand farthest from the pulley, letting the cable run in front of your body.",

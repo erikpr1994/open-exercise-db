@@ -22,6 +22,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Set a barbell in a landmine attachment and fit it with viking press handles, or grip the bar directly at the collar.",
     "Stand facing the pivot with elbows bent about 90 degrees, palms facing each other.",

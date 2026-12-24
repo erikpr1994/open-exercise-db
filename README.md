@@ -52,6 +52,9 @@ Each data release (`v*`) ships `exercises.json` — every exercise merged into a
 array, with derived fields (such as loaded joint regions) computed at build
 time. It also ships `translations.json`: for each language, the `name`,
 `aliases`, `instructions` and `reviewed` mark of each exercise, keyed by id.
+`startsWith` says whether a rep starts with the lifting or the lowering phase,
+and `movement` is the word for the lifting phase, for an app that counts tempo.
+An exercise without one of them has not been read for it yet.
 Consume releases, not `main`. Released ids are stable. A set
 measurement type, laterality or directionality changes only as a correction
 listed in `corrected-exercises.json`: CI compares every change against the
@@ -64,10 +67,10 @@ shipped data publishes a new release. Version numbers follow a simple
 policy — **patch** for additive or corrective data changes, **minor** for
 changes consumers should review before upgrading (exercise removals,
 measurement type corrections, vocabulary or schema changes), and **major**
-for incompatible schema restructures. The automatic release picks patch, except that it detects
-removed exercise ids and bumps minor on its own. Schema-driven minors and
-majors are cut by hand: push a `vX.Y.0` tag, or run the "Auto release"
-workflow with an explicit version.
+for incompatible schema restructures. The automatic release picks patch, or
+minor when an exercise is gone or a schema or a vocabulary changed. Any other
+version is cut by hand: push a `vX.Y.0` tag, or run the "Auto release" workflow
+with an explicit version.
 
 Every release's notes carry a generated "Data changes" section — added ids,
 removed ids with their tombstone reasons, and modified ids with the fields

@@ -18,6 +18,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Place two kettlebells behind your feet. Bend your knees and sit back to pick up the kettlebells.",
     "Swing the kettlebells between your legs forcefully and reverse the direction.",

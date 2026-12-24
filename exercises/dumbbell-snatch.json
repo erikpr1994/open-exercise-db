@@ -24,6 +24,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand with feet shoulder-width apart, a dumbbell on the floor between the feet.",
     "Hinge down and grip the dumbbell with one hand.",

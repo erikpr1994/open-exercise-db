@@ -21,6 +21,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Clean a kettlebell to the rack position, then rotate it so the bell points straight up and the base sits on top of your fist.",
     "Grip the handle firmly enough to keep the bell balanced without it tipping to either side.",

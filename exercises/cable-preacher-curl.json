@@ -16,6 +16,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Place a preacher bench about 2 feet in front of a pulley machine.",
     "Attach a straight bar to the low pulley.",

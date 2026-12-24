@@ -17,6 +17,7 @@
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Anchor a resistance band low to a fixed object and loop the free end around the top of one foot.",
     "Stand or sit facing the anchor with the leg extended so the band has tension.",

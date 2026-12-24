@@ -26,6 +26,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Set up as for a conventional deadlift, with the bar over the middle of your feet and a grip just outside your legs.",
     "Pull the bar off the floor until it is just below your knees.",

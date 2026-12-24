@@ -17,6 +17,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Get a platform of some sort (it can be an aerobics or calf raise platform) that is around 4-6 inches in height.",
     "Place it on the seat of the cable row machine.",

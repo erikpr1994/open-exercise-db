@@ -24,6 +24,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Set a loaded barbell on the floor and stand over it with feet wider than hip-width.",
     "Squat down and cradle the bar in the crooks of your elbows, hands clasped in front of your chest.",

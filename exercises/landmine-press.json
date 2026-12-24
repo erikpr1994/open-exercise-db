@@ -23,6 +23,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Wedge one end of a barbell into a landmine attachment or a sturdy corner and load the other end with weight.",
     "Take a half-kneeling position with the knee opposite your pressing arm forward, or stand with feet shoulder-width apart, and hold the end of the barbell at shoulder height with your palm facing in and elbow tucked.",

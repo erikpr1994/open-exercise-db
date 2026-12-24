@@ -23,6 +23,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Set up and perform the first and second pull of a clean exactly as normal, accelerating the bar with hip extension to full body extension.",
     "At full extension, shrug and pull with the arms as in a normal clean, but do not re-bend the knees or drop under the bar.",

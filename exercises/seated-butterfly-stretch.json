@@ -19,6 +19,7 @@
   ],
   "measurementType": "time",
   "laterality": "bilateral",
+  "movement": "squeeze",
   "instructions": [
     "Sit on the floor with knees bent and press the soles of your feet together.",
     "Let your knees fall open toward the floor.",

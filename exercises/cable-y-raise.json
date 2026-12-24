@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Set two pulleys at the lowest position. Cross the cables and hold the left handle in your right hand and the right handle in your left hand.",
     "Stand in the middle of the two pulleys with a small bend in your knees and your hands crossed in front of your hips.",

@@ -21,6 +21,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Sit into the machine with your upper back against the pad and your feet flat on the platform, knees bent to roughly a right angle.",
     "Position the hip pad across your hips and choose a weight you can control.",

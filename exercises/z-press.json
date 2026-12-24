@@ -23,6 +23,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Set a barbell in a rack at about shoulder height while seated on the floor, or clean a light bar into position.",
     "Sit on the floor with your legs extended straight in front of you and unrack the bar so it rests across your upper chest with a grip just outside shoulder width.",

@@ -22,6 +22,8 @@
   ],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "open",
   "instructions": [
     "Start on all fours with the hands under the shoulders and the knees under the hips.",
     "Place one hand behind your head, or keep that arm free to reach.",

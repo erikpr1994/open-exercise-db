@@ -1,10 +1,11 @@
 name: Auto release
 
 # Every merge to main that changes the shipped data publishes a patch
-# release automatically. Minor and major versions are still cut by hand
-# by pushing a v* tag (see release.yml); tags created here use the
-# built-in GITHUB_TOKEN, which GitHub never lets re-trigger release.yml,
-# so the two workflows cannot double-publish.
+# release automatically, or a minor one when it removes an exercise or
+# changes a schema or a vocabulary. Other versions are cut by hand by
+# pushing a v* tag (see release.yml); tags created here use the built-in
+# GITHUB_TOKEN, which GitHub never lets re-trigger release.yml, so the
+# two workflows cannot double-publish.
 
 on:
   push:
@@ -80,6 +81,9 @@ jobs:
                 );
                 console.log(released.some((e) => !current.has(e.id)) ? "minor" : "patch");
               ')
+            fi
+            if [ -n "$latest" ] && ! git diff --quiet "$latest" HEAD -- schema vocab; then
+              bump=minor
             fi
             next=$(node -e '
               const [major, minor, patch] = process.argv[1].replace(/^v/, "").split(".").map(Number);
