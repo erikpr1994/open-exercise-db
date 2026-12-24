@@ -2,7 +2,8 @@
 
 Open, curated exercise database. One JSON file per exercise in
 `exercises/`, one per family in `families/`, controlled vocabularies in
-`vocab/`, JSON Schemas in `schema/`, tooling in `scripts/`. Public domain.
+`vocab/`, JSON Schemas in `schema/`, tooling in `scripts/`. Public domain,
+except the 3D clips.
 
 ## Commands
 
@@ -46,6 +47,9 @@ These rules protect consumers of the released data. Never weaken them.
   publishes the next patch release, or the next minor release when it
   removes an exercise. Vocabulary or schema changes are a minor release,
   cut by hand through the "Auto release" workflow dispatch with a version.
+- The 3D clips never enter git. They ship as `clips.tar` on `clips-<n>`
+  releases, under CC BY 4.0 (`clips/LICENSE.md`). Never mark a clip release
+  as latest: consumers and the auto release read the latest release as data.
 
 ## Working style
 

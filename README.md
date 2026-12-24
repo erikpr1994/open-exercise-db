@@ -33,6 +33,7 @@ vocab/      Controlled vocabularies (muscles, equipment, categories, …)
 exercises/  One JSON file per exercise, named by slug
 families/   One JSON file per family, named by slug
 images/     Exercise photos: images/<exercise-id>/<n>.jpg
+clips/      Licence of the 3D clips, which ship as releases
 scripts/    Validation and build tooling
 ```
 
@@ -45,7 +46,7 @@ pair each name with a `loading` characteristic
 
 ## Consuming the data
 
-Each release ships `exercises.json` — every exercise merged into a single
+Each data release (`v*`) ships `exercises.json` — every exercise merged into a single
 array, with derived fields (such as loaded joint regions) computed at build
 time. Consume releases, not `main`. Released ids are stable. A set
 measurement type, laterality or directionality changes only as a correction
@@ -73,6 +74,19 @@ Removing an exercise is exceptional. It requires a tombstone entry in
 a released id. Consumers can read that file to migrate references away from
 ids that will not return.
 
+## 3D clips
+
+Every exercise has a looping 3D clip that colours the working muscles, and a
+still of it, each in a light and a dark version: `<id>.mp4`, `<id>.dark.mp4`,
+`<id>.webp` and `<id>.dark.webp`. They are not in git. Each `clips-<n>`
+[release](https://github.com/erikpr1994/open-exercise-db/releases) holds one
+`clips.tar`. `clips-1` holds the whole first set, and each later one holds only
+the new and changed files, so unpack them in order. A clip release is never
+marked as the latest release: that one is always the data.
+
+The clips are [CC BY 4.0](clips/LICENSE.md): use them anywhere, with credit to
+Peak Health.
+
 ## Contributing
 
 Every change lands as a pull request. CI validates schema conformance, unique
@@ -83,6 +97,7 @@ pull request.
 
 ## License
 
-[Unlicense](LICENSE) — public domain. The exercise data and images originate
+[Unlicense](LICENSE) — public domain, except the 3D clips, which are
+[CC BY 4.0](clips/LICENSE.md). The exercise data and images originate
 from free-exercise-db (also Unlicense). Attribution is appreciated, not
 required.
