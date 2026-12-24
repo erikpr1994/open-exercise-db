@@ -22,6 +22,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Choose a flat bench and place a dumbbell on each side of it.",
     "Place the right leg on top of the end of the bench, bend your torso forward from the waist until your upper body is parallel to the floor, and place your right hand on the other end of the bench for support.",

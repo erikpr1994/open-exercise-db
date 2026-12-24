@@ -22,6 +22,8 @@
   ],
   "measurementType": "reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Attach the middle of a resistance band to a high point, for example a door anchor or a pull-up bar.",
     "Kneel or sit facing the anchor. Hold one end in each hand with your arms straight up and the band tight.",

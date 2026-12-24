@@ -21,6 +21,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand tall holding a light dumbbell in each hand, palms facing down.",
     "Raise your upper arms to shoulder height with the elbows bent 90 degrees, so the forearms point down toward the floor.",

@@ -22,6 +22,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Sit on the floor with your upper back against the long side of a bench. Roll a padded barbell over your legs until it is across your hips.",
     "Put the working foot flat on the floor so that its shin is vertical at the top. Move the other foot forward until its heel is level with the toes of the working foot.",

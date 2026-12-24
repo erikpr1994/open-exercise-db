@@ -22,6 +22,7 @@
   ],
   "measurementType": "assisted_weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Set the pin in the machine's weight stack to the amount of assistance you need; more weight selected gives more help and an easier rep.",
     "Kneel on the lower pad or step onto the footplate, and take an overhand, shoulder-width grip on the handles or bar above you.",

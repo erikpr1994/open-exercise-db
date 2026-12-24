@@ -18,6 +18,8 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "squeeze",
   "instructions": [
     "Adjust the handles so that they are fully to the rear. Make an appropriate weight selection and adjust the seat height so the handles are at shoulder level. Grasp the handles with your hands facing inwards. This will be your starting position.",
     "In a semicircular motion, pull your hands out to your side and back, contracting your rear delts.",

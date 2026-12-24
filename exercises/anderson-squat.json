@@ -22,6 +22,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "In a power rack, set the safety pins at the depth you want each rep to start from, typically at or just above parallel.",
     "Load the bar onto the pins and get under it in a normal back squat position, feet shoulder width or slightly wider.",

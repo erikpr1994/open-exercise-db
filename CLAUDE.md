@@ -33,7 +33,7 @@ These rules protect consumers of the released data. Never weaken them.
   `corrected-exercises.json` in the same change.
   `check-release-compat.mjs` rejects any other change. A version of a
   movement that is measured differently is a separate exercise in the same
-  family. A `measurementType` correction is a minor release.
+  family.
 - Field values marked `x-vocab` must exist in the matching `vocab/` file.
   To use a new value, add it to the vocabulary in the same pull request.
 - Families are broad movement groups. All squat variants belong to the one
@@ -43,6 +43,9 @@ These rules protect consumers of the released data. Never weaken them.
   English step. When you add an exercise or change its English steps, write the
   translation in the same change. `"reviewed": false` marks a machine
   translation: only a person who read the text sets it to `true`.
+- `startsWith` and `movement` say how a rep starts and what a coach calls
+  its lifting phase. Set both when you add an exercise counted in reps. They
+  must agree with the first and the working step of the instructions.
 - `aliases` holds common alternative English names for search. An alias must
   not repeat the exercise name, and must not repeat the canonical name of a
   different exercise.
@@ -50,8 +53,9 @@ These rules protect consumers of the released data. Never weaken them.
   goes directly after `name`.
 - Releases are automatic: a merge to `main` that changes the shipped data
   publishes the next patch release, or the next minor release when it
-  removes an exercise. Vocabulary or schema changes are a minor release,
-  cut by hand through the "Auto release" workflow dispatch with a version.
+  removes an exercise or changes a vocabulary or a schema. A
+  `measurementType` correction is a minor release cut by hand, through the
+  "Auto release" workflow dispatch with a version.
 - The 3D clips never enter git. They ship as `clips.tar` on `clips-<n>`
   releases, under CC BY 4.0 (`clips/LICENSE.md`). Never mark a clip release
   as latest: consumers and the auto release read the latest release as data.

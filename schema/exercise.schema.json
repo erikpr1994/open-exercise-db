@@ -100,6 +100,16 @@
         { "type": "string", "x-vocab": "directionalities" }
       ]
     },
+    "startsWith": {
+      "type": "string",
+      "x-vocab": "rep-phases",
+      "description": "The phase that the first rep starts with, from the start position in the instructions: lifting for a deadlift or a pull-up, lowering for a squat or a bench press. Absent when nobody has stated it; lowering is then the usual reading. It can change in any release."
+    },
+    "movement": {
+      "type": "string",
+      "x-vocab": "movements",
+      "description": "The word a coach says for the lifting phase: up, push, pull, squeeze or open. Absent when nobody has stated it; up is then the usual reading. It can change in any release."
+    },
     "breathPattern": {
       "type": "array",
       "minItems": 2,

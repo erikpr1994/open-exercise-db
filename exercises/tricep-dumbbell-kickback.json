@@ -18,6 +18,8 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Place your left knee and your left hand on a flat bench. Hold a dumbbell in your right hand with your palm facing your torso. Keep your back straight and almost parallel to the floor, and keep your head up.",
     "Lift your right upper arm until it is close to your torso and parallel to the floor. Your forearm points to the floor, with a 90-degree angle between your forearm and upper arm. This is your starting position.",

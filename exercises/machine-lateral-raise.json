@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Adjust the seat so that your shoulders align with the pivot points of the machine. Sit with your chest against the pad.",
     "Put the outside of your arms or elbows against the pads, or hold the handles, with your arms at your sides.",

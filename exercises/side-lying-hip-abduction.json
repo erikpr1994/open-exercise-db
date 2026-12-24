@@ -18,6 +18,8 @@
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "squeeze",
   "instructions": [
     "Lie on your side with the bottom knee bent and the top leg straight, in line with your body.",
     "Keep your pelvis stacked and your toes pointing forward.",

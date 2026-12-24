@@ -21,6 +21,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Grab a dumbbell with each hand and stand up erect.",
     "Clean (lift) the dumbbells to the chest/shoulder level and then rotate your wrists so that your palms are facing towards you as if you were getting ready to perform an Arnold Press. This will be your starting position.",

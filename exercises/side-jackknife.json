@@ -18,6 +18,7 @@
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [],
   "images": [
     "side-jackknife/0.jpg",

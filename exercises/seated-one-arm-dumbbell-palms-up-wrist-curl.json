@@ -14,6 +14,7 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Sit on a flat bench with a dumbbell in your right hand.",
     "Place your feet flat on the floor, at a distance that is slightly wider than shoulder width apart.",

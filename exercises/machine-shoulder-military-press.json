@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Sit down on the Shoulder Press Machine and select the weight.",
     "Grab the handles to your sides as you keep the elbows bent and in line with your torso. This will be your starting position.",

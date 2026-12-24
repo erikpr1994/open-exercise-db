@@ -18,6 +18,7 @@
   "secondaryMuscles": [],
   "measurementType": "time",
   "laterality": "bilateral",
+  "movement": "squeeze",
   "instructions": [
     "Lie on your back with your knees bent and your feet flat on the floor.",
     "Place a ball, cushion or folded towel between your knees.",

@@ -18,6 +18,7 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand on the ball of one foot on a step, with the heel hanging off the edge.",
     "Hold a dumbbell or kettlebell in the hand on the same side as the working leg.",

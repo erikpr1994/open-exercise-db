@@ -23,6 +23,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Sit down at a lat pulldown station and adjust the thigh pads so your legs are held firmly in place with your feet flat on the floor.",
     "Grab the bar with an overhand grip at about shoulder width, arms fully extended overhead. Keep your chest up, torso upright, and shoulders pulled down and back. This is your starting position.",

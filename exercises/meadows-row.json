@@ -24,6 +24,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Secure one end of a barbell in a landmine attachment or a corner, and load the other end with a plate.",
     "Stand perpendicular to the bar in a staggered stance, with the foot closest to the bar in front. Hinge at the hips until your torso is nearly parallel to the floor and rest your non-working forearm on your front thigh for support.",

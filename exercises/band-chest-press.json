@@ -22,6 +22,8 @@
   ],
   "measurementType": "reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Attach the middle of a resistance band at chest height behind you, for example to a door anchor or a rack.",
     "Hold one end in each hand at the sides of your chest, with your elbows bent and a little below your shoulders.",

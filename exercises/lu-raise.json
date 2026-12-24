@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand tall with a light dumbbell in each hand at your sides, palms facing in.",
     "Keep your elbows almost straight and raise the dumbbells out to the sides, as in a lateral raise.",

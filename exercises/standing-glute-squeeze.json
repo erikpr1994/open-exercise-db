@@ -17,6 +17,7 @@
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand tall with the feet hip-width apart and the knees soft.",
     "Squeeze both glutes and tilt the pelvis slightly back, as if you tuck the tailbone under.",

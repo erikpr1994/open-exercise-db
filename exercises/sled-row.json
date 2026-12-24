@@ -17,6 +17,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Attach dual handles to a sled connected by a rope or chain. Load the sled to an appropriate weight. Face the sled, backing up until there is some tension in the line.",
     "With a handle in each hand, bend the knees slightly, keep your head and chest up, and begin with your arms extended.",

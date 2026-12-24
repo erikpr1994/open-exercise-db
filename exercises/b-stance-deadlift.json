@@ -23,6 +23,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lowering",
   "instructions": [
     "Hold a dumbbell in each hand and stand with your working leg forward, taking most of your weight.",
     "Slide the other foot back until only the ball of that foot rests lightly on the floor, like a kickstand, for light balance only.",

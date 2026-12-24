@@ -21,6 +21,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "open",
   "instructions": [
     "Sit in the machine with your back against the pad and the outside of each thigh against a leg pad.",
     "Set the start position so your legs are together, and choose a weight you can control.",

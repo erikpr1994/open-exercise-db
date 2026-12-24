@@ -22,6 +22,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "movement": "push",
   "instructions": [
     "Sit in the leg press with your back and head flat against the pad, and place one foot centered on the platform, hip-width from the midline.",
     "Rest the other foot off the platform, or lightly on the frame, out of the way of the movement.",

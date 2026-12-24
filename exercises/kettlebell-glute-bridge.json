@@ -20,6 +20,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Lie on your back with your knees bent and feet flat on the floor, hip-width apart.",
     "Hold a kettlebell with both hands directly over your hips, arms straight.",

@@ -24,6 +24,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand with your feet hip width apart and a dumbbell on the floor on each side of your feet, or one dumbbell between them.",
     "Push your hips back, bend your knees and hold the dumbbells with a firm grip. Keep your back flat.",

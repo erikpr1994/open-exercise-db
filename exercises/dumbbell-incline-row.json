@@ -23,6 +23,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
   "instructions": [
     "Using a neutral grip, lean into an incline bench.",
     "Take a dumbbell in each hand with a neutral grip, beginning with the arms straight. This will be your starting position.",

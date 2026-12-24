@@ -20,6 +20,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "squeeze",
   "instructions": [
     "Attach an ankle cuff to a low pulley and fasten it around the ankle furthest from the machine.",
     "Stand side-on to the machine and step away until the cable is taut, letting the strapped leg cross slightly in front of the standing leg.",

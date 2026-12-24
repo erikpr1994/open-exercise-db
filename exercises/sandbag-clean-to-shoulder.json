@@ -26,6 +26,7 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand over the sandbag with feet shoulder-width apart, hips hinged back and chest over the bag.",
     "Grip the sides or handles of the bag with a flat back and a braced core.",

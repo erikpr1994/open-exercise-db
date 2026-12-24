@@ -17,6 +17,7 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Load a trap bar and step inside it. Stand up straight holding the handles at your sides with a neutral grip, feet shoulder-width apart. This is your starting position.",
     "Keeping your arms straight, raise your shoulders straight up toward your ears as high as you can, exhaling as you lift.",

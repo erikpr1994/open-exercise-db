@@ -20,6 +20,8 @@
   "measurementType": "reps",
   "laterality": "unilateral",
   "directionality": "bidirectional",
+  "startsWith": "lifting",
+  "movement": "open",
   "instructions": [
     "Begin standing on one leg, holding to a vertical support.",
     "Raise the unsupported knee to 90 degrees. This will be your starting position.",

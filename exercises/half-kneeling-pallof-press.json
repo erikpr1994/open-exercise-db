@@ -20,6 +20,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [
     "Set a cable handle at chest height. Kneel side-on to the stack on the knee farthest from it, with the other foot flat on the floor in front of you.",
     "Hold the handle with both hands against the centre of your chest. Tuck your tail bone under and squeeze the glute of the kneeling leg.",

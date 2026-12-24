@@ -18,6 +18,7 @@
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Hold the gripper in one hand with the handles resting across the base of your fingers, not deep in your palm.",
     "Wrap your fingers and thumb around the handles and set your wrist in a straight, neutral position.",

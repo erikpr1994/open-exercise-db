@@ -22,6 +22,7 @@
   ],
   "measurementType": "weighted_bodyweight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Attach a weight to a dip belt and secure it around your waist.",
     "Grab the pull-up bar with the palms facing your torso and a grip closer than shoulder width. Hang with both arms fully extended. This is your starting position.",

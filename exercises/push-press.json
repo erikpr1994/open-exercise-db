@@ -20,6 +20,8 @@
   ],
   "measurementType": "weight_reps",
   "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
   "instructions": [],
   "images": [
     "push-press/0.jpg",

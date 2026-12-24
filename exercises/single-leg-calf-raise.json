@@ -18,6 +18,7 @@
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "unilateral",
+  "startsWith": "lifting",
   "instructions": [
     "Stand on one foot, using a wall or rail for light balance if needed.",
     "Rise up onto the ball of your foot as high as you can.",
