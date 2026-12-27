@@ -1,0 +1,35 @@
+{
+  "id": "wall-push-up",
+  "name": "Wall Push-Up",
+  "aliases": [
+    "Wall Pushup",
+    "Wall Press-Up",
+    "Standing Push-Up"
+  ],
+  "family": "push-up",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "startsWith": "lowering",
+  "movement": "push",
+  "instructions": [
+    "Stand facing a wall at about arm's length. Put your palms on the wall at shoulder height, slightly wider than your shoulders.",
+    "Brace your trunk so that your body forms a straight line from head to heels.",
+    "Bend your elbows and bring your chest slowly toward the wall. Do not let your hips sag.",
+    "Press through your palms until your arms are straight again."
+  ],
+  "images": [],
+  "video": null
+}

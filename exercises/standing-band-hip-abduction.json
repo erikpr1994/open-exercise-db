@@ -1,0 +1,35 @@
+{
+  "id": "standing-band-hip-abduction",
+  "name": "Standing Band Hip Abduction",
+  "aliases": [
+    "Band Hip Abduction",
+    "Banded Hip Abduction",
+    "Standing Banded Hip Abduction"
+  ],
+  "family": "hip-abduction",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "pull",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "abductors"
+  ],
+  "secondaryMuscles": [
+    "glutes"
+  ],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "squeeze",
+  "instructions": [
+    "Anchor a band low around a solid post. Stand side-on to the post and loop the band around the ankle of the leg farthest from it.",
+    "Step away until the band is taut. Stand tall on the near leg and hold the post or a wall if you need balance.",
+    "Keep the knee straight and the toes forward, and move the banded leg out to the side against the band.",
+    "Stop before your trunk leans or your pelvis tilts, and pause briefly.",
+    "Bring the leg back slowly. Do all the repetitions, then turn around and change legs."
+  ],
+  "images": [],
+  "video": null
+}

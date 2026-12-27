@@ -1,0 +1,37 @@
+{
+  "id": "bodyweight-split-squat",
+  "name": "Bodyweight Split Squat",
+  "aliases": [
+    "Split Squat",
+    "Static Lunge",
+    "Stationary Lunge"
+  ],
+  "family": "squat",
+  "variantGroup": "Split & Single-Leg",
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "startsWith": "lowering",
+  "movement": "up",
+  "instructions": [
+    "Stand tall and take a long step forward, with your feet hip-width apart. Keep the front foot flat and the heel of the back foot off the floor.",
+    "Keep your trunk upright and your hands on your hips.",
+    "Bend both knees and lower straight down until the back knee is just above the floor. Keep the front knee in line with your toes.",
+    "Press through the front foot to stand up. Keep both feet where they are.",
+    "Do all the repetitions, then change the front leg."
+  ],
+  "images": [],
+  "video": null
+}

@@ -1,10 +1,6 @@
 {
   "id": "split-squats",
   "name": "Split Squats",
-  "aliases": [
-    "static lunge",
-    "stationary lunge"
-  ],
   "family": "mobility",
   "variantGroup": null,
   "modality": "stretching",

@@ -1,0 +1,36 @@
+{
+  "id": "banded-glute-bridge",
+  "name": "Banded Glute Bridge",
+  "aliases": [
+    "Glute Bridge with Band",
+    "Mini Band Glute Bridge",
+    "Resistance Band Glute Bridge"
+  ],
+  "family": "glute-bridge",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "push",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "abductors",
+    "hamstrings"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "up",
+  "instructions": [
+    "Put a loop band around your thighs, just above the knees. Lie on your back with your knees bent and your feet flat on the floor, hip-width apart.",
+    "Press your knees out against the band until they are in line with your feet. Keep that tension for the whole set.",
+    "Press through your heels and lift your hips until your body forms a straight line from shoulders to knees.",
+    "Pause and squeeze your glutes at the top without arching your lower back.",
+    "Lower your hips slowly to the floor, with the knees still pressed out, and repeat."
+  ],
+  "images": [],
+  "video": null
+}
