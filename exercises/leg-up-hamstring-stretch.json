@@ -1,6 +1,10 @@
 {
   "id": "leg-up-hamstring-stretch",
   "name": "Leg-Up Hamstring Stretch",
+  "aliases": [
+    "supine hamstring stretch",
+    "lying hamstring stretch"
+  ],
   "family": "hamstring-stretch",
   "variantGroup": null,
   "modality": "stretching",

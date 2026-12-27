@@ -1,0 +1,37 @@
+{
+  "id": "single-leg-squat",
+  "name": "Single-Leg Squat",
+  "aliases": [
+    "One-Leg Squat",
+    "Partial Single-Leg Squat",
+    "Single-Leg Mini Squat"
+  ],
+  "family": "squat",
+  "variantGroup": "Split & Single-Leg",
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "abductors",
+    "glutes",
+    "hamstrings"
+  ],
+  "measurementType": "reps",
+  "laterality": "unilateral",
+  "startsWith": "lowering",
+  "movement": "up",
+  "instructions": [
+    "Stand on one leg. Lift the other foot off the floor in front of you with the knee bent, and reach your arms forward for balance.",
+    "Bend the standing knee and sit your hips back, with your heel flat on the floor and your chest up.",
+    "Lower only as far as you can with the knee in line with your toes and your pelvis level, to about 60 degrees of knee bend.",
+    "Press through the whole foot to stand up again without touching the floor with the other foot.",
+    "Do all the repetitions, then change legs."
+  ],
+  "images": [],
+  "video": null
+}

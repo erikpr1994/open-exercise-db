@@ -1,0 +1,36 @@
+{
+  "id": "side-plank-with-top-leg-raised",
+  "name": "Side Plank with Top Leg Raised",
+  "aliases": [
+    "Side Bridge with Top Leg Raised",
+    "Side Plank Leg Lift",
+    "Star Side Plank",
+    "Star Plank"
+  ],
+  "family": "side-bridge",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": null,
+  "force": "static",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals",
+    "abductors"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "shoulders"
+  ],
+  "measurementType": "time",
+  "laterality": "unilateral",
+  "instructions": [
+    "Lie on your side with your forearm on the floor and your elbow directly under your shoulder. Keep your legs straight and stacked.",
+    "Lift your hips until your body forms a straight line from head to feet.",
+    "Raise the top leg in line with your body, without letting it drift forward or back.",
+    "Hold the position. Keep your hips high and your pelvis stacked, and keep breathing.",
+    "Lower the leg and then your hips. Turn to the other side and repeat."
+  ],
+  "images": [],
+  "video": null
+}
