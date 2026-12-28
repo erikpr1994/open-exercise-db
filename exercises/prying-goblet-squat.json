@@ -1,0 +1,35 @@
+{
+  "id": "prying-goblet-squat",
+  "name": "Prying Goblet Squat",
+  "aliases": [
+    "goblet squat pry",
+    "goblet prying squat",
+    "goblet squat hold with pry",
+    "kettlebell prying squat"
+  ],
+  "family": "squat",
+  "variantGroup": "Front & Goblet",
+  "modality": "stretching",
+  "level": "beginner",
+  "mechanic": null,
+  "force": "static",
+  "equipment": "kettlebells",
+  "primaryMuscles": [
+    "adductors"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "measurementType": "weighted_time",
+  "laterality": "bilateral",
+  "instructions": [
+    "Hold a light kettlebell by the horns, close to your chest. Stand with your feet about shoulder-width apart and your toes turned out slightly.",
+    "Squat down as deep as you can with your heels on the floor and your chest up, until your elbows are inside your knees.",
+    "Stay at the bottom. Push your knees out gently with your elbows and shift your weight slowly from side to side.",
+    "Keep moving and breathe slowly for the set time, then stand up."
+  ],
+  "images": [],
+  "video": null
+}
