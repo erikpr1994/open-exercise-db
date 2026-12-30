@@ -18,7 +18,7 @@
     "triceps"
   ],
   "measurementType": "weight_reps",
-  "laterality": "bilateral",
+  "laterality": "unilateral",
   "startsWith": "lifting",
   "movement": "push",
   "instructions": [
