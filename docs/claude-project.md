@@ -1,10 +1,11 @@
 # How Claude works on this repo
 
-This repo has no claude.ai Project of its own. Claude reaches it from two of
+This repo has no claude.ai Project of its own. Claude reaches it from three of
 Erik's other Claude Projects, and from local sessions on Erik's Mac. This page
 records that setup so it can move to the Mac (T3 Code) without losing anything.
 
-Snapshot taken 2026-11-27 from the repo, the other projects' setup docs and the
+The table of who writes here was corrected on 2026-12-30. The rest is a
+snapshot taken 2026-11-27 from the repo, the other projects' setup docs and the
 Mac. The claude.ai settings were not read directly: they come from the docs
 linked below, which were read from the live projects on 2026-11-26.
 
@@ -12,7 +13,8 @@ linked below, which were read from the live projects on 2026-11-26.
 
 | Source | Lives in | When (Madrid time) | What it does here |
 | --- | --- | --- | --- |
-| Weekly catalogue enrichment | Claude Project "Peak Health" ([its doc](https://github.com/erikpr1994/peakhealth/blob/main/docs/agents/claude-project.md#scheduled-tasks)) | Thursday 05:00 | Works the open `new-exercise` issues and adds researched exercises on a `claude/catalogue-enrichment-<date>` branch, one PR. After the release, opens a catalogue sync PR in peakhealth. |
+| Weekly catalogue enrichment | Claude Project "Peak Health" ([its doc](https://github.com/erikpr1994/peakhealth/blob/main/docs/agents/claude-project.md#scheduled-tasks)) | Thursday 05:00 | Adds researched exercises on a `claude/catalogue-enrichment-<date>` branch, one PR. Leaves the `new-exercise` issues alone. After the release, opens a catalogue sync PR in peakhealth. |
+| Make requested exercises | Claude Project "Pulso" | Daily 07:37 | Works the open `new-exercise` issues, one PR per exercise ([its steps](https://github.com/erikpr1994/peakhealth/blob/main/docs/new-exercise.md)). Asks Erik before an exercise goes live. |
 | Monthly agent docs prune (all projects) | Claude Project "Peak Health" | 28th, 10:17 | Prunes `CLAUDE.md` and opens a PR for Erik. Skips the repo after 60 days with no commit. |
 | Weekly build-in-public refresh | Claude Project "Build in Public" ([its doc](https://github.com/erikpr1994/build-in-public/blob/main/docs/operations.md)) | Monday 09:47 | Reads the last week of merged PRs and releases as material for posts. Writes nothing here. |
 | Local sessions | Erik's Mac, `~/Documents/Projects/open-exercise-db` | On demand | Hand fixes, for example PR #90. |
