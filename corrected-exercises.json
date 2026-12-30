@@ -1398,5 +1398,189 @@
     "to": "unilateral",
     "date": "2026-12-22",
     "reason": "The movement works one side at a time; an admin corrected it in Peak Health."
+  },
+  {
+    "id": "external-rotation-with-cable",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions hold the handle in one hand and work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "cable-internal-rotation",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions hold the handle in one hand and work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "internal-rotation-with-band",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions hold the band in one hand and work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "shotgun-row",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions pull a single handle with one arm; the bilateral value contradicts them."
+  },
+  {
+    "id": "standing-leg-curl",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions curl the right leg and then the left leg; the bilateral value contradicts them."
+  },
+  {
+    "id": "hip-flexion-with-band",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions attach the band to one ankle and work one leg at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "hip-extension-with-bands",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions attach the band to one ankle and work one leg at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "dumbbell-side-bend",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions hold one dumbbell and change hands after the set; the bilateral value contradicts them."
+  },
+  {
+    "id": "decline-oblique-crunch",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions finish the set on one side before they switch to the other; the bilateral value contradicts them."
+  },
+  {
+    "id": "elbow-to-knee",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions finish the repetitions on one side before they switch sides; the bilateral value contradicts them."
+  },
+  {
+    "id": "isometric-neck-exercise-sides",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions hold one side of the neck, rest, and repeat on the other side; the bilateral value contradicts them."
+  },
+  {
+    "id": "side-neck-stretch",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions tilt the head to one side and stretch one side of the neck; the bilateral value contradicts them."
+  },
+  {
+    "id": "side-jackknife",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The images show one side of the waist worked while lying on the other; the bilateral value contradicts them."
+  },
+  {
+    "id": "bent-press",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions lift one kettlebell to one shoulder, so they work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "bottoms-up-clean-from-the-hang-position",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions hold the kettlebell in one hand; the bilateral value contradicts them."
+  },
+  {
+    "id": "kettlebell-arnold-press",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions lift one kettlebell to one shoulder, so they work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "kettlebell-dead-clean",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions lift one kettlebell to one shoulder, so they work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "kettlebell-hang-clean",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions lift one kettlebell to one shoulder, so they work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "kettlebell-seated-press",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions lift one kettlebell to one shoulder, so they work one arm at a time; the bilateral value contradicts them."
+  },
+  {
+    "id": "leg-over-floor-press",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions press one kettlebell on the working side; the bilateral value contradicts them."
+  },
+  {
+    "id": "circus-bell",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions press the bell overhead from one shoulder with one arm; the bilateral value contradicts them."
+  },
+  {
+    "id": "plate-pinch",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions pinch the plates in one hand and then switch arms; the bilateral value contradicts them."
+  },
+  {
+    "id": "side-standing-long-jump",
+    "field": "laterality",
+    "from": "bilateral",
+    "to": "unilateral",
+    "date": "2026-12-30",
+    "reason": "The instructions jump to one side; the catalogue counts a sideways movement as one set per side, as for lateral-shuffle; the bilateral value contradicts them."
   }
 ]

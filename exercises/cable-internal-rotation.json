@@ -17,7 +17,7 @@
   ],
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
-  "laterality": "bilateral",
+  "laterality": "unilateral",
   "startsWith": "lifting",
   "movement": "pull",
   "instructions": [
