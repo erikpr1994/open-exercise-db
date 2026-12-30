@@ -18,7 +18,7 @@
   "secondaryMuscles": [],
   "measurementType": "weight_reps",
   "laterality": "unilateral",
-  "startsWith": "lifting",
+  "startsWith": "lowering",
   "movement": "squeeze",
   "instructions": [
     "Begin by moving the pulleys to the high position, select the resistance to be used, and take a handle in each hand.",

@@ -5,23 +5,24 @@
     "back extension",
     "hyperextension"
   ],
-  "family": "back-lat-stretch",
+  "family": "back-extension",
   "variantGroup": null,
-  "modality": "stretching",
+  "modality": "strength",
   "level": "beginner",
-  "mechanic": null,
-  "force": "static",
+  "mechanic": "isolation",
+  "force": "pull",
   "equipment": "body only",
   "primaryMuscles": [
-    "abdominals"
+    "lower back"
   ],
   "secondaryMuscles": [],
   "measurementType": "reps",
   "laterality": "bilateral",
   "startsWith": "lifting",
   "instructions": [
-    "Lie on your stomach with your arms out to your sides. This will be your starting position.",
-    "Using your lower back muscles, extend your spine lifting your chest off of the ground. Do not use your arms to push yourself up. Keep your head up during the movement. Repeat for 10-20 repetitions."
+    "Lie face down with your arms out to your sides. This is the starting position.",
+    "Use your lower back muscles to lift your chest a little off the floor. Do not push with your arms, and keep your neck in line with your back.",
+    "Lower your chest slowly and repeat for the recommended number of repetitions."
   ],
   "images": [
     "lower-back-curl/0.jpg",

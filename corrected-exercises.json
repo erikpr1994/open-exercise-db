@@ -1582,5 +1582,13 @@
     "to": "unilateral",
     "date": "2026-12-30",
     "reason": "The instructions jump to one side; the catalogue counts a sideways movement as one set per side, as for lateral-shuffle; the bilateral value contradicts them."
+  },
+  {
+    "id": "dumbbell-lying-rear-lateral-raise",
+    "field": "laterality",
+    "from": "unilateral",
+    "to": "bilateral",
+    "date": "2026-12-30",
+    "reason": "Step 1 holds a dumbbell in each hand and step 3 raises both arms together; only the wrong last step said to switch arms, and it is corrected. This undoes the correction of 2026-08-27, which followed that step."
   }
 ]

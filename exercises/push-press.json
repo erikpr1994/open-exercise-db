@@ -22,7 +22,13 @@
   "laterality": "bilateral",
   "startsWith": "lifting",
   "movement": "push",
-  "instructions": [],
+  "instructions": [
+    "Take the bar from a rack at upper chest height and rest it on the front of your shoulders. Hold it just outside your shoulders, with your elbows a little in front of the bar. Stand with your feet about hip width apart. This is the starting position.",
+    "Breathe in and brace your trunk. Bend your knees a little and dip straight down, with your torso upright and your heels on the floor.",
+    "Without a pause, push the floor away hard and straighten your legs to drive the bar up from your shoulders.",
+    "When your legs are straight, press the bar until your arms are straight over your head. Keep your knees straight. Breathe out as you press.",
+    "Lower the bar to your shoulders and bend your knees a little to soften it. Stand up straight again and repeat."
+  ],
   "images": [
     "push-press/0.jpg",
     "push-press/1.jpg"
