@@ -19,7 +19,12 @@
   "measurementType": "reps",
   "laterality": "unilateral",
   "startsWith": "lifting",
-  "instructions": [],
+  "instructions": [
+    "Lie on your side with one leg on top of the other. Put your lower forearm on the floor in front of you for balance, and your upper hand behind your head with the elbow pointing up. This is the starting position.",
+    "Breathe out and lift your top leg and your torso at the same time, so that your elbow and your leg move towards each other. Keep the leg straight. Hold for a second and squeeze the side of your waist.",
+    "Breathe in and lower your leg and torso slowly to the starting position. Do not pull on your neck.",
+    "Repeat for the recommended number of repetitions, then change sides."
+  ],
   "images": [
     "side-jackknife/0.jpg",
     "side-jackknife/1.jpg"
