@@ -1,6 +1,9 @@
 {
   "id": "decline-dumbbell-triceps-extension",
   "name": "Decline Dumbbell Triceps Extension",
+  "aliases": [
+    "decline dumbbell skull crusher"
+  ],
   "family": "triceps-extension",
   "variantGroup": "Skullcrusher/Lying",
   "modality": "strength",

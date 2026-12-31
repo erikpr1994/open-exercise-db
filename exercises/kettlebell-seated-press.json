@@ -1,6 +1,9 @@
 {
   "id": "kettlebell-seated-press",
   "name": "Kettlebell Seated Press",
+  "aliases": [
+    "seated kettlebell press"
+  ],
   "family": "overhead-press",
   "variantGroup": "Kettlebell",
   "modality": "strength",

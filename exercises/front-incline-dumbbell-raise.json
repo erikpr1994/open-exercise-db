@@ -1,6 +1,9 @@
 {
   "id": "front-incline-dumbbell-raise",
   "name": "Front Incline Dumbbell Raise",
+  "aliases": [
+    "incline dumbbell front raise"
+  ],
   "family": "front-raise",
   "variantGroup": null,
   "modality": "strength",

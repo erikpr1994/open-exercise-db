@@ -1,6 +1,10 @@
 {
   "id": "lying-rear-delt-raise",
   "name": "Lying Rear Delt Raise",
+  "aliases": [
+    "prone rear delt fly",
+    "prone rear delt raise"
+  ],
   "family": "reverse-fly",
   "variantGroup": null,
   "modality": "strength",

@@ -1,6 +1,10 @@
 {
   "id": "decline-ez-bar-triceps-extension",
   "name": "Decline EZ Bar Triceps Extension",
+  "aliases": [
+    "decline skull crusher",
+    "decline EZ bar skull crusher"
+  ],
   "family": "triceps-extension",
   "variantGroup": "Skullcrusher/Lying",
   "modality": "strength",

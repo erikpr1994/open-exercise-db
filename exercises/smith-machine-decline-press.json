@@ -1,6 +1,9 @@
 {
   "id": "smith-machine-decline-press",
   "name": "Smith Machine Decline Press",
+  "aliases": [
+    "smith machine decline bench press"
+  ],
   "family": "bench-press",
   "variantGroup": "Decline",
   "modality": "strength",

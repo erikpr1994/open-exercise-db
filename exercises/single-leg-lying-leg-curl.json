@@ -1,0 +1,35 @@
+{
+  "id": "single-leg-lying-leg-curl",
+  "name": "Single-Leg Lying Leg Curl",
+  "aliases": [
+    "one-leg lying leg curl",
+    "single-leg hamstring curl",
+    "unilateral leg curl"
+  ],
+  "family": "leg-curl",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "pull",
+  "equipment": "leg curl machine",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "calves"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "unilateral",
+  "startsWith": "lifting",
+  "movement": "pull",
+  "instructions": [
+    "Lie face down on the leg curl machine with your knees in line with its pivot point. Put one leg under the roller pad, just above the heel, and keep the other leg out of the way. Hold the handles. This is the starting position.",
+    "Press your hips into the bench and brace your trunk.",
+    "Breathe out and curl the working leg toward your glutes as far as you can. Do not lift your hips or push with the free leg.",
+    "Hold for a second, then breathe in and lower the pad slowly until the leg is almost straight.",
+    "Do all the repetitions on one leg, then change legs."
+  ],
+  "images": [],
+  "video": null
+}

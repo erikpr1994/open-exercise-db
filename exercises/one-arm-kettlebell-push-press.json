@@ -1,6 +1,9 @@
 {
   "id": "one-arm-kettlebell-push-press",
   "name": "One-Arm Kettlebell Push Press",
+  "aliases": [
+    "single-arm kettlebell push press"
+  ],
   "family": "push-press",
   "variantGroup": null,
   "modality": "strength",

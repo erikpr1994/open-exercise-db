@@ -1,6 +1,9 @@
 {
   "id": "barbell-seated-calf-raise",
   "name": "Barbell Seated Calf Raise",
+  "aliases": [
+    "seated barbell calf raise"
+  ],
   "family": "calf-raise",
   "variantGroup": null,
   "modality": "strength",

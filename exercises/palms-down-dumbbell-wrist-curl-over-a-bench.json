@@ -1,6 +1,9 @@
 {
   "id": "palms-down-dumbbell-wrist-curl-over-a-bench",
   "name": "Palms-Down Dumbbell Wrist Curl Over A Bench",
+  "aliases": [
+    "dumbbell reverse wrist curl"
+  ],
   "family": "wrist-curl",
   "variantGroup": null,
   "modality": "strength",

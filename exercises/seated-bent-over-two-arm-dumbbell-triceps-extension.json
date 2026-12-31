@@ -1,6 +1,9 @@
 {
   "id": "seated-bent-over-two-arm-dumbbell-triceps-extension",
   "name": "Seated Bent-Over Two-Arm Dumbbell Triceps Extension",
+  "aliases": [
+    "seated dumbbell kickback"
+  ],
   "family": "triceps-extension",
   "variantGroup": "Kickback",
   "modality": "strength",

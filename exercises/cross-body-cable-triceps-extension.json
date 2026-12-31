@@ -1,0 +1,32 @@
+{
+  "id": "cross-body-cable-triceps-extension",
+  "name": "Cross-Body Cable Triceps Extension",
+  "aliases": [
+    "cross cable triceps extension",
+    "crossbody triceps extension",
+    "dual cable triceps extension"
+  ],
+  "family": "triceps-extension",
+  "variantGroup": "Pushdown/Cable",
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "force": "push",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "measurementType": "weight_reps",
+  "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
+  "instructions": [
+    "Set the two pulleys of a cable station high. Take the left cable in your right hand and the right cable in your left hand, and stand in the middle.",
+    "Bend your elbows so that your hands are in front of your chest and the cables cross. Keep your upper arms close to your sides and your shoulders down. This is the starting position.",
+    "Breathe out and push your hands down and out to the sides until your arms are straight. Move only your forearms.",
+    "Hold for a second, then breathe in and bend your elbows slowly back to the starting position. Repeat."
+  ],
+  "images": [],
+  "video": null
+}
