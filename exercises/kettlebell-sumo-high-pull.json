@@ -1,6 +1,10 @@
 {
   "id": "kettlebell-sumo-high-pull",
   "name": "Kettlebell Sumo High Pull",
+  "aliases": [
+    "kettlebell high pull",
+    "kettlebell sumo deadlift high pull"
+  ],
   "family": "olympic-pull",
   "variantGroup": null,
   "modality": "strength",

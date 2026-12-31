@@ -1,0 +1,38 @@
+{
+  "id": "smith-machine-reverse-lunge",
+  "name": "Smith Machine Reverse Lunge",
+  "aliases": [
+    "smith reverse lunge",
+    "smith machine rear lunge",
+    "smith machine lunge"
+  ],
+  "family": "lunge",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "smith machine",
+  "primaryMuscles": [
+    "quadriceps",
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "adductors",
+    "calves",
+    "hamstrings"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "unilateral",
+  "startsWith": "lowering",
+  "movement": "up",
+  "instructions": [
+    "Set the bar at shoulder height. Step under it and rest it across your upper back. Unlock the bar and stand tall with your feet hip-width apart, a little in front of the bar.",
+    "Brace your trunk and step straight back with one leg, landing on the ball of that foot.",
+    "Bend both knees and lower the bar until the back knee is just above the floor. Keep the whole front foot on the floor and the front knee in line with your toes.",
+    "Push through the front foot to stand up and bring the back foot forward again.",
+    "Do all the repetitions on one side, then change sides, or change legs on each repetition."
+  ],
+  "images": [],
+  "video": null
+}

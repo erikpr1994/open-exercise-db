@@ -1,6 +1,10 @@
 {
   "id": "one-arm-kettlebell-clean-and-jerk",
   "name": "One-Arm Kettlebell Clean and Jerk",
+  "aliases": [
+    "single-arm kettlebell clean and jerk",
+    "kettlebell long cycle"
+  ],
   "family": "clean",
   "variantGroup": null,
   "modality": "strength",

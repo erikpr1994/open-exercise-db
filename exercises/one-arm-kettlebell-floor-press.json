@@ -1,6 +1,9 @@
 {
   "id": "one-arm-kettlebell-floor-press",
   "name": "One-Arm Kettlebell Floor Press",
+  "aliases": [
+    "single-arm kettlebell floor press"
+  ],
   "family": "floor-press",
   "variantGroup": null,
   "modality": "strength",

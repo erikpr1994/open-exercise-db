@@ -1,0 +1,35 @@
+{
+  "id": "dumbbell-push-press",
+  "name": "Dumbbell Push Press",
+  "aliases": [
+    "db push press"
+  ],
+  "family": "push-press",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "quadriceps",
+    "triceps"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "push",
+  "instructions": [
+    "Stand with your feet about hip width apart. Hold a dumbbell in each hand at your shoulders, with your palms facing each other. This is the starting position.",
+    "Breathe in and brace your trunk. Bend your knees a little and dip straight down, with your torso upright and your heels on the floor.",
+    "Without a pause, push the floor away hard and straighten your legs to drive the dumbbells up from your shoulders.",
+    "When your legs are straight, press the dumbbells until your arms are straight over your head. Breathe out as you press.",
+    "Lower the dumbbells to your shoulders under control. Stand up straight again and repeat."
+  ],
+  "images": [],
+  "video": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "hand-release-push-up",
+  "name": "Hand-Release Push-Up",
+  "aliases": [
+    "HRPU",
+    "Hand-Release Press-Up",
+    "Dead-Stop Push-Up"
+  ],
+  "family": "push-up",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "middle back",
+    "shoulders",
+    "triceps"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "startsWith": "lowering",
+  "movement": "push",
+  "instructions": [
+    "Put your hands on the floor, slightly wider than your shoulders. Straighten your arms and legs so that your body forms a straight line from head to heels. This is the starting position.",
+    "Breathe in and lower your body under control until your chest rests on the floor.",
+    "Squeeze your shoulder blades together and lift both hands off the floor. Keep your legs and trunk tight.",
+    "Put your hands back in the same place. Breathe out and push your body up in one piece until your arms are straight.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "images": [],
+  "video": null
+}

@@ -1,6 +1,10 @@
 {
   "id": "cable-lying-triceps-extension",
   "name": "Cable Lying Triceps Extension",
+  "aliases": [
+    "cable skull crusher",
+    "lying cable triceps extension"
+  ],
   "family": "triceps-extension",
   "variantGroup": "Pushdown/Cable",
   "modality": "strength",

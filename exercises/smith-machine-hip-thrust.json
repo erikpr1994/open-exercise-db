@@ -1,0 +1,36 @@
+{
+  "id": "smith-machine-hip-thrust",
+  "name": "Smith Machine Hip Thrust",
+  "aliases": [
+    "smith hip thrust",
+    "smith machine hip thruster"
+  ],
+  "family": "hip-thrust",
+  "variantGroup": "Machine",
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "smith machine",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "adductors",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "measurementType": "weight_reps",
+  "laterality": "bilateral",
+  "startsWith": "lifting",
+  "movement": "up",
+  "instructions": [
+    "Put a bench behind the bar of the Smith machine, parallel to the bar. Sit on the floor with your shoulder blades against the long side of the bench and the bar over your hips. Put a pad on the bar.",
+    "Bend your knees and put your feet flat on the floor, about hip width apart. Lift your hips a little to unlock the bar. This is the starting position.",
+    "Brace your trunk, push through your heels and lift your hips until your body is straight from shoulders to knees. Your shins should be close to vertical.",
+    "Squeeze your glutes for a second. Do not arch your lower back.",
+    "Lower your hips under control and repeat."
+  ],
+  "images": [],
+  "video": null
+}

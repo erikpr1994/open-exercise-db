@@ -1,6 +1,9 @@
 {
   "id": "cable-seated-crunch",
   "name": "Cable Seated Crunch",
+  "aliases": [
+    "seated cable crunch"
+  ],
   "family": "crunch",
   "variantGroup": "Cable",
   "modality": "strength",

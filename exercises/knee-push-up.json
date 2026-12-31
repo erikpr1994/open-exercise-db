@@ -1,0 +1,36 @@
+{
+  "id": "knee-push-up",
+  "name": "Knee Push-Up",
+  "aliases": [
+    "Modified Push-Up",
+    "Kneeling Push-Up",
+    "Push-Up on Knees"
+  ],
+  "family": "push-up",
+  "variantGroup": null,
+  "modality": "strength",
+  "level": "beginner",
+  "mechanic": "compound",
+  "force": "push",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "measurementType": "reps",
+  "laterality": "bilateral",
+  "startsWith": "lowering",
+  "movement": "push",
+  "instructions": [
+    "Kneel on a mat and put your hands on the floor, slightly wider than your shoulders. Move your knees back until your body forms a straight line from head to knees, with your arms straight. This is the starting position.",
+    "Brace your trunk and squeeze your glutes. Breathe in, bend your elbows and lower your chest until it almost touches the floor. Do not let your hips sag or stay behind.",
+    "Breathe out and push through your palms until your arms are straight. Keep your body in one line.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "images": [],
+  "video": null
+}
